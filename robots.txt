@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smartmoneyradar.github.io/sitemap.xml
