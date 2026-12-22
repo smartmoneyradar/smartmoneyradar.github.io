@@ -1,1889 +1,2047 @@
 {
- "updated": "2026-12-18T16:30:00+09:00",
- "headline": {
-  "ko": "월가 은행 14곳 중 13곳이 2027년 추가 상승을 점치고, 거물 투자자들은 4 대 4로 갈렸다",
-  "en": "13 of 14 Wall Street banks see more gains in 2027 — big-name investors are split 4 to 4"
- },
- "lede": {
-  "ko": "JPMorgan이 목표치를 월가 최저인 7,700으로 낮추는 등 은행들도 눈높이를 내리는 중이다. 개인 투자자 중에서는 애크먼·우드·세일러·거스트너가 강세, 달리오·팔리하피티야·큐번·브란트가 경계 쪽이다.",
-  "en": "Banks are trimming too, with JPMorgan cutting to a Street-low 7,700. Among individuals, Ackman, Wood, Saylor and Gerstner lean bullish; Dalio, Palihapitiya, Cuban and Brandt lean cautious."
- },
- "schedule": {
-  "ko": "매일 07:43 · 21:43 (한국 시간) 갱신",
-  "en": "refreshed daily at 07:43 and 21:43 KST"
- },
- "market": {
-  "spx": 7196.6,
-  "spxDate": "2026-12-17",
-  "items": [
-   {
-    "k": {
-     "ko": "S&P 500",
-     "en": "S&P 500"
-    },
-    "v": "7,196.60",
-    "chg": 3.19,
-    "d": "12/17",
-    "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262353369-nasdaq-surges-ai-stocks-rebound-nvidia-tradingkey"
-   },
-   {
-    "k": {
-     "ko": "나스닥",
-     "en": "Nasdaq"
-    },
-    "v": "24,420.18",
-    "chg": 4.14,
-    "d": "12/17",
-    "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262353369-nasdaq-surges-ai-stocks-rebound-nvidia-tradingkey"
-   },
-   {
-    "k": {
-     "ko": "코스피",
-     "en": "KOSPI"
-    },
-    "v": "5,153.66",
-    "chg": 2.26,
-    "d": "12/17",
-    "u": "https://www.ket.kr/news/article.html?no=42773"
-   },
-   {
-    "k": {
-     "ko": "미 10년물",
-     "en": "US 10Y"
-    },
-    "v": "4.88%",
-    "chg": null,
-    "note": {
-     "ko": "5% 근접 (12/17 보도)",
-     "en": "near 5% (12/17)"
-    },
-    "d": "12/11",
-    "u": "https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/"
-   },
-   {
-    "k": {
-     "ko": "미 기준금리",
-     "en": "Fed funds"
-    },
-    "v": "4.00–4.25%",
-    "chg": null,
-    "note": {
-     "ko": "12/9 인상",
-     "en": "hiked 12/9"
-    },
-    "d": "12/09",
-    "u": "https://journalarta.com/en/2026/12/15/chamath-palihapitiya-ai-borrowing-costs-softbank/"
-   },
-   {
-    "k": {
-     "ko": "비트코인",
-     "en": "Bitcoin"
-    },
-    "v": "$44,843",
-    "chg": null,
-    "note": {
-     "ko": "일간 종가",
-     "en": "daily close"
-    },
-    "d": "12/17",
-    "u": "https://www.tokenpost.com/news/investing/77852"
-   }
-  ]
- },
- "investors": [
-  {
-   "id": "ackman",
-   "name": {
-    "ko": "빌 애크먼",
-    "en": "Bill Ackman"
-   },
-   "org": "Pershing Square",
-   "handle": "BillAckman",
-   "style": {
-    "ko": "행동주의",
-    "en": "Activist"
-   },
-   "stance": "bull",
-   "asof": "2026-11-29",
-   "view": {
-    "ko": "연말 강세장 예상. 레버리지를 줄인 헤지펀드들이 12월 FOMC 이후 다시 주식을 살 것이라고 봄.",
-    "en": "Expects a year-end rally; thinks deleveraged hedge funds will return as buyers after the December Fed meeting."
-   },
-   "long": [
-    "META"
-   ],
-   "short": [],
-   "holdings": {
-    "ko": "Meta 자본의 약 10% (2025년 말 기준 공개분)",
-    "en": "Meta ≈ 10% of capital (disclosed as of end-2025)"
-   },
-   "summary": {
-    "ko": "11월 29일 X 글에서 2026년 말 상승 랠리를 전망했다. 12월 9일 금리 인상은 예상하면서도 워시 의장이 매파적이지 않을 것으로 봤다. 그전에는 연준이 또 실수하려 한다며 금융 여건이 크게 조여졌다고 경고했다.",
-    "en": "In a Nov 29 X post he called for a year-end rally, expecting a Dec 9 hike but a not-so-hawkish Chair Warsh. Earlier he warned the Fed was about to make another mistake as financial conditions had tightened sharply."
-   },
-   "sources": [
-    {
-     "t": "24/7 Wall St · 11/30",
-     "u": "https://247wallst.com/investing/2026/11/30/bill-ackman-says-the-stock-market-is-positioned-for-a-bull-run-to-finish-2026/"
-    },
-    {
-     "t": "Stocktwits",
-     "u": "https://stocktwits.com/news-articles/markets/equity/why-bill-ackman-thinks-markets-are-positioned-for-a-bull-run-at-the-end-of-the-year/cNR4EObR9FP"
-    },
-    {
-     "t": "Yahoo/Benzinga · Meta",
-     "u": "https://www.aol.com/articles/bill-ackmans-hedge-fund-reveals-195802433.html"
-    }
-   ],
-   "bio": {
-    "ko": "2004년 퍼싱스퀘어를 세운 행동주의 헤지펀드 매니저. 10개 안팎의 대형 우량주에 집중 투자하고 경영진에게 변화를 요구한다. 2020년 코로나 폭락 직전 약 2,700만 달러짜리 신용 헤지로 26억 달러를 번 거래가 유명하다.",
-    "en": "Activist manager who founded Pershing Square in 2004. Runs a concentrated book of about ten large quality companies and pushes management for change. Best known for turning a roughly $27M credit hedge into $2.6B just before the 2020 Covid crash."
-   }
+  "updated": "2026-12-22T08:10:00+09:00",
+  "headline": {
+    "ko": "월가 은행 14곳 중 13곳이 2027년 추가 상승을 점치고, 거물 투자자들은 4 대 4로 갈렸다",
+    "en": "13 of 14 Wall Street banks see more gains in 2027 — big-name investors are split 4 to 4"
   },
-  {
-   "id": "wood",
-   "name": {
-    "ko": "캐시 우드",
-    "en": "Cathie Wood"
-   },
-   "org": "ARK Invest",
-   "handle": "CathieDWood",
-   "style": {
-    "ko": "파괴적 혁신",
-    "en": "Disruptive innovation"
-   },
-   "stance": "bull",
-   "asof": "2026-12-09",
-   "view": {
-    "ko": "하락장에서 혁신주를 계속 매수. 비트코인 급락에도 회복력을 옹호.",
-    "en": "Keeps buying innovation names into weakness; defended Bitcoin's resilience during the slide."
-   },
-   "long": [
-    "SPCX",
-    "AMD",
-    "CRWV",
-    "XE",
-    "CRSP",
-    "BEAM",
-    "KTOS",
-    "COIN"
-   ],
-   "short": [],
-   "holdings": {
-    "ko": "SpaceX가 ARKK의 약 9.8% (12/11 기준)",
-    "en": "SpaceX ≈ 9.8% of ARKK (as of 12/11)"
-   },
-   "cut": [
-    "NVDA",
-    "PLTR",
-    "META",
-    "SHOP",
-    "NET"
-   ],
-   "summary": {
-    "ko": "12월 7일 ARKK로 SpaceX·AMD·CoreWeave·Cerebras를 샀고, 이어 X-Energy·CRISPR·Beam·Kratos를 사흘 연속 매수했다. 반대로 Nvidia·Palantir·Meta·Shopify·Cloudflare는 줄였고, Illumina·BYD·Kaspi는 전량 정리했다.",
-    "en": "ARKK bought SpaceX, AMD, CoreWeave and Cerebras on Dec 7, then X-Energy, CRISPR, Beam and Kratos three days running, while trimming Nvidia, Palantir, Meta, Shopify and Cloudflare and exiting Illumina, BYD and Kaspi."
-   },
-   "sources": [
-    {
-     "t": "Benzinga · 12/07",
-     "u": "https://www.benzinga.com/node/63941090"
-    },
-    {
-     "t": "Stocktwits · 12/10",
-     "u": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-doubles-down-on-xe-beam-crsp-ktos-stocks-offloads-amd-nvda-pltr-shop/cN5ZMh2R9Ds"
-    },
-    {
-     "t": "Journal Arta · 주간",
-     "u": "https://journalarta.com/en/2026/12/07/cathie-woods-ark-invest-weekly-recap-coinbase-illumina-byd/"
-    }
-   ],
-   "bio": {
-    "ko": "2014년 ARK 인베스트를 세웠다. AI, 로봇, 유전체, 블록체인 같은 '파괴적 혁신' 기업에 5년 이상 내다보고 투자한다. 매매 내역을 매일 공개하는 것으로 유명하고, 2020년 ARKK가 급등하며 스타가 됐지만 이후 큰 변동성도 겪었다.",
-    "en": "Founded ARK Invest in 2014 to back 'disruptive innovation' (AI, robotics, genomics, blockchain) on a five-plus-year horizon. Publishes trades daily. ARKK's 2020 surge made her a star, followed by deep drawdowns."
-   }
+  "lede": {
+    "ko": "JPMorgan이 목표치를 월가 최저인 7,700으로 낮추는 등 은행들도 눈높이를 내리는 중이다. 개인 투자자 중에서는 애크먼·우드·거스트너·톰 리가 강세, 달리오·팔리하피티야·큐번·브란트가 경계 쪽이다. 버리는 Nvidia 숏을 접고 콜로 돌아섰다.",
+    "en": "Banks are trimming too, with JPMorgan cutting to a Street-low 7,700. Among individuals, Ackman, Wood, Gerstner and Tom Lee lean bullish; Dalio, Palihapitiya, Cuban and Brandt lean cautious. Burry has flipped his Nvidia short to calls."
   },
-  {
-   "id": "gerstner",
-   "name": {
-    "ko": "브래드 거스트너",
-    "en": "Brad Gerstner"
-   },
-   "org": "Altimeter",
-   "handle": "altcap",
-   "style": {
-    "ko": "테크 성장",
-    "en": "Tech growth"
-   },
-   "stance": "bull",
-   "asof": "2026-11-16",
-   "view": {
-    "ko": "AI는 '2005년의 구글' 같은 국면이라며 장기 강세. 단, 레버리지는 경계하고 비중은 중간 수준.",
-    "en": "Calls AI a 'Google 2005' moment and stays long-term bullish, but avoids leverage and runs moderate exposure."
-   },
-   "long": [
-    "ANT"
-   ],
-   "short": [],
-   "cut": [
-    "NVDA",
-    "META"
-   ],
-   "holdings": {
-    "ko": "13F에서 Nvidia가 1위였으나 비중을 줄이는 중으로 보도됨",
-    "en": "Nvidia was #1 in its 13F; reported to be trimming"
-   },
-   "summary": {
-    "ko": "11월 16일 CNBC에서 AI 경쟁을 2005년의 구글에 비유했다. 보도에 따르면 Nvidia 비중을 줄이고 Anthropic IPO에 크게 베팅했다. Meta는 지금 AI 선두 주자가 아니라며 전량 매도했다.",
-    "en": "On CNBC on Nov 16 he likened the AI race to Google in 2005. He is reported to be trimming Nvidia and betting big on Anthropic's IPO, and exited Meta, saying it is not an AI leader today."
-   },
-   "sources": [
-    {
-     "t": "24/7 Wall St · 11/16",
-     "u": "https://www.webull.com/news/15936197983060992"
-    },
-    {
-     "t": "24/7 Wall St · Anthropic",
-     "u": "https://247wallst.com/cards/a-longtime-nvidia-holder-cutting-to-a-small-position-while-w-amd-podcast-episode-01m7jz9a95ngdghqt630jn7rpr"
-    },
-    {
-     "t": "Benzinga · Meta",
-     "u": "https://www.aol.com/articles/meta-not-among-market-leaders-223109835.html"
-    }
-   ],
-   "bio": {
-    "ko": "테크 전문 투자사 알티미터 캐피털의 창업자. 상장 주식과 비상장 기업에 함께 투자하며, 클라우드·AI 인프라 같은 장기 테크 흐름에 크게 베팅한다. CNBC와 팟캐스트에서 AI 투자 논리를 자주 설명한다.",
-    "en": "Founder of Altimeter Capital, investing across public and private tech with big bets on long-run shifts like cloud and AI infrastructure. A frequent voice on CNBC and podcasts on the AI investment case."
-   }
+  "schedule": {
+    "ko": "매일 07:43 · 21:43 (한국 시간) 갱신",
+    "en": "refreshed daily at 07:43 and 21:43 KST"
   },
-  {
-   "id": "burry",
-   "name": {
-    "ko": "마이클 버리",
-    "en": "Michael Burry"
-   },
-   "org": "Cassandra Unchained (Substack)",
-   "handle": "michaeljburry",
-   "style": {
-    "ko": "역발상 가치",
-    "en": "Contrarian value"
-   },
-   "stance": "neutral",
-   "asof": "2026-12-03",
-   "view": {
-    "ko": "AI 버블 시각은 그대로지만, 포트폴리오는 최근 들어 가장 롱 비중이 높고 숏 비중이 낮은 상태.",
-    "en": "Still sees an AI bubble, but his book now carries its highest long and lowest short allocation in some time."
-   },
-   "long": [
-    "JD",
-    "TCEHY",
-    "BYDDY",
-    "DKNG",
-    "FLUT",
-    "MOH",
-    "MELI"
-   ],
-   "short": [
-    "NVDA",
-    "PLTR",
-    "MET"
-   ],
-   "holdings": {
-    "ko": "13F 의무 없음 (Scion 등록 말소). 서브스택 공개분 기준",
-    "en": "No 13F (Scion deregistered); based on Substack disclosures"
-   },
-   "summary": {
-    "ko": "11월 20일 Nvidia 풋의 75%를 팔고 장기 콜을 헤지로 샀다. 젠슨 황 복귀 뒤에도 숏 논리는 유효하다고 했고, 주가가 200달러가 되면 다시 공매도하겠다고 밝혔다. 11월 말에는 나스닥100 풋을 정리했고, 12월 3일 60개 종목 순위에서 Microsoft를 2위에 올렸다.",
-    "en": "On Nov 20 he sold 75% of his Nvidia puts and bought long-dated calls as a hedge. He says the short thesis still holds after Huang's return and would short again near $200. He closed his Nasdaq-100 puts in late November and ranked Microsoft 2nd of 60 stocks on Dec 3."
-   },
-   "sources": [
-    {
-     "t": "Crypto Briefing · 11/25",
-     "u": "https://cryptobriefing.com/michael-burry-shifts-predominantly-long-portfolio/"
-    },
-    {
-     "t": "Benzinga · NVDA",
-     "u": "https://www.webull.com/news/15977037244711936"
-    },
-    {
-     "t": "Stocktwits · JD/Tencent/BYD",
-     "u": "https://stocktwits.com/news-articles/markets/equity/michael-burry-says-nvidia-s-precarious-normal-returns-with-jensen-huang-back-at-the-helm-loads-up-on-jd-tencent-byd-stocks/cNbs1igR9kU"
-    },
-    {
-     "t": "Funds Society",
-     "u": "https://www.fundssociety.com/en/news/mercados/michael-burry-closing-his-nasdaq-100-puts-does-not-imply-more-optimism-about-ai/"
-    },
-    {
-     "t": "FourWeekMBA · 12/03",
-     "u": "https://fourweekmba.com/michael-burry/"
-    }
-   ],
-   "bio": {
-    "ko": "2008년 서브프라임 붕괴에 베팅해 큰 수익을 내 영화 「빅쇼트」의 실제 주인공이 됐다. 버블을 경고하는 역발상 투자로 유명하다. 2025년 말 헤지펀드 사이언을 정리한 뒤 유료 서브스택 'Cassandra Unchained'로 견해와 포지션을 공개한다.",
-    "en": "Profited from the 2008 subprime collapse and became the real-life lead of The Big Short. Known for contrarian bubble calls. After closing Scion in late 2025 he shares views and positions through his paid Substack, Cassandra Unchained."
-   }
-  },
-  {
-   "id": "chanos",
-   "name": {
-    "ko": "짐 차노스",
-    "en": "Jim Chanos"
-   },
-   "org": "Kynikos",
-   "handle": "WallStCynic",
-   "style": {
-    "ko": "공매도",
-    "en": "Short seller"
-   },
-   "stance": "neutral",
-   "asof": "2026-12-11",
-   "view": {
-    "ko": "S&P 500은 적정 가격이라 롱, 상장 사모펀드 운용사는 숏. 시장 붕괴가 아니라 비유동성 자산의 재평가에 베팅.",
-    "en": "Long the S&P 500 as fairly priced, short listed private-equity managers: a bet on repricing illiquidity, not a crash."
-   },
-   "long": [
-    "SPX"
-   ],
-   "short": [
-    "PE",
-    "SPCX",
-    "TSLA",
-    "FRHC"
-   ],
-   "holdings": null,
-   "summary": {
-    "ko": "12월 11일 상장 사모펀드 운용사들을 공매도 중이라고 밝혔다. 사모신용 시장이 1980년대 정크본드 붐과 닮았다는 이유다. 지금이 1999년 같은 국면이라며 SpaceX·Tesla도 숏 목록에 올렸고, 어떤 AI 기업도 Nvidia보다 비싸면 안 된다고 했다.",
-    "en": "On Dec 11 he said he is short listed private-equity firms, likening private credit to the 1980s junk-bond boom. He sees a '1999-type moment', counts SpaceX and Tesla among his shorts, and says no AI company should trade above Nvidia's valuation."
-   },
-   "sources": [
-    {
-     "t": "Coinotag · 12/12",
-     "u": "https://en.coinotag.com/jim-chanos-short-private-equity-long-sp-500"
-    },
-    {
-     "t": "Newsquawk",
-     "u": "https://www.newsquawk.com/headlines/investor-jim-chanos-has-a-small-short-position-in-freedom-holding-frhc"
-    },
-    {
-     "t": "Benzinga",
-     "u": "https://www.webull.com/news/15322411233076224"
-    }
-   ],
-   "bio": {
-    "ko": "1985년 공매도 전문 펀드 키니코스를 세웠고, 2001년 엔론의 회계 문제를 일찍 짚어 낸 공매도의 대가. 과열된 업종과 회계가 의심스러운 기업을 찾아 숏을 건다. 2023년 헤지펀드를 정리하고 이후에는 개인 계좌 위주로 운용한다.",
-    "en": "Founded short-selling firm Kynikos in 1985 and famously flagged Enron's accounting early. Hunts overheated sectors and questionable accounting. Wound down his hedge funds in 2023 and now runs mostly separate accounts."
-   }
-  },
-  {
-   "id": "pabrai",
-   "name": {
-    "ko": "모니시 파브라이",
-    "en": "Mohnish Pabrai"
-   },
-   "org": "Pabrai Funds (Dalal Street)",
-   "handle": "MohnishPabrai",
-   "style": {
-    "ko": "집중 가치투자",
-    "en": "Concentrated value"
-   },
-   "stance": "neutral",
-   "asof": "2026-11-13",
-   "view": {
-    "ko": "시장 전망보다 종목 단위. 석탄·해양 시추 같은 경기순환 자산에 집중.",
-    "en": "Bottom-up rather than market calls; concentrated in cyclicals like coal and offshore drilling."
-   },
-   "long": [
-    "HCC",
-    "RIG",
-    "AMR",
-    "KSPI"
-   ],
-   "short": [],
-   "holdings": {
-    "ko": "Warrior Met Coal 45.4% · Transocean 41.2% · Alpha Met 7.9% (13F, 2026년 9월 30일 기준)",
-    "en": "Warrior Met Coal 45.4% · Transocean 41.2% · Alpha Met 7.9% (13F, Sep 30)"
-   },
-   "summary": {
-    "ko": "11월 13일 제출한 13F에 미국 주식 4종목, 3억 6천만 달러가 담겼다. Transocean을 약 40% 늘렸고 Kaspi.kz 비중을 크게 키웠다. 미국 밖 투자는 13F에 나오지 않는다.",
-    "en": "His Nov 13 13F shows four US stocks worth $362M. He added about 40% to Transocean and sharply built up Kaspi.kz. Non-US holdings don't appear in a 13F."
-   },
-   "sources": [
-    {
-     "t": "Arincen · 13F",
-     "u": "https://en.arincen.com/funds/mohnish-pabrai-dalal-street"
-    },
-    {
-     "t": "aktiencheck · Q3",
-     "u": "https://aktiencheck.de/depot/mohnish-pabrai"
-    }
-   ],
-   "bio": {
-    "ko": "버핏 방식을 충실히 따르는 가치투자자로, 저서 『The Dhandho Investor』로 알려졌다. 아주 적은 종목에 크게 집중하고, 손실 위험은 작고 수익 가능성은 큰 기회를 찾는다. 최근 몇 년은 석탄·해양 시추처럼 시장이 외면한 경기순환주에 크게 베팅했다.",
-    "en": "A Buffett-style value investor known for The Dhandho Investor. Runs very concentrated bets seeking low-risk, high-upside setups, lately in out-of-favor cyclicals like coal and offshore drilling."
-   }
-  },
-  {
-   "id": "dalio",
-   "name": {
-    "ko": "레이 달리오",
-    "en": "Ray Dalio"
-   },
-   "org": {
-    "ko": "브리지워터 창업자 (2025년 지분·이사직 정리)",
-    "en": "Bridgewater founder (left in 2025)"
-   },
-   "handle": "RayDalio",
-   "style": {
-    "ko": "매크로",
-    "en": "Macro"
-   },
-   "stance": "bear",
-   "asof": "2026-12-10",
-   "view": {
-    "ko": "빚이 너무 많은 정부는 결국 부도 대신 화폐 가치를 떨어뜨린다고 봄. 채권보다 금을 선호.",
-    "en": "Heavily indebted governments devalue rather than default; prefers gold over bonds."
-   },
-   "long": [
-    "GOLD"
-   ],
-   "short": [],
-   "holdings": {
-    "ko": "브리지워터는 더 이상 달리오가 직접 운용하지 않음 → 기관 탭 참고",
-    "en": "Bridgewater is no longer run by Dalio → see Institutions"
-   },
-   "summary": {
-    "ko": "12월 10일 X에 싱가포르 GIC 전 최고투자책임자와 나눈 대화 영상을 올렸다. 부채가 감당할 수 없는 수준이 되면 정부는 거의 언제나 부도보다 화폐 가치 절하를 택한다고 했다. 미국의 2조 달러 재정적자와 GDP 대비 100%에 이른 국가부채를 근거로 들며, 그 대비책으로 금을 꼽았다.",
-    "en": "On Dec 10 he posted on X a clip of his talk with GIC's former CIO, arguing that governments facing unsustainable debt almost always devalue rather than default. He pointed to America's $2T deficit and debt near 100% of GDP, and named gold as his hedge."
-   },
-   "sources": [
-    {
-     "t": "Benzinga · 12/10 X",
-     "u": "https://www.benzinga.com/markets/macro-economic-events/26/12/64065864/ray-dalio-warns-us-debt-currency-devaluation-gold-hedge"
-    },
-    {
-     "t": "Fortune · 12/16",
-     "u": "https://fortune.com/2026/12/16/ray-dalio-says-heavily-indebted-countries-like-the-u-s-wont-default-instead-theyll-devalue-their-currency-as-inflation-runs-rampant/"
-    },
-    {
-     "t": "Yahoo Finance",
-     "u": "https://finance.yahoo.com/economy/policy/articles/ray-dalio-says-heavily-indebted-223004279.html"
-    }
-   ],
-   "bio": {
-    "ko": "1975년 세계 최대 헤지펀드 브리지워터를 세운 매크로 투자자. 경제를 '부채 사이클'로 설명하고, 경기와 상관없이 버티는 '올웨더' 포트폴리오를 만들었다. 저서 『원칙』으로도 유명하며, 2025년 브리지워터 지분과 이사직을 모두 정리했다.",
-    "en": "Founded Bridgewater, the world's largest hedge fund, in 1975. Frames the economy through debt cycles and created the All Weather portfolio. Author of Principles; fully exited Bridgewater's ownership and board in 2025."
-   }
-  },
-  {
-   "id": "chamath",
-   "name": {
-    "ko": "차마스 팔리하피티야",
-    "en": "Chamath Palihapitiya"
-   },
-   "org": "Social Capital · All-In",
-   "handle": "chamath",
-   "style": {
-    "ko": "벤처·테크",
-    "en": "Venture / tech"
-   },
-   "stance": "bear",
-   "asof": "2026-12-15",
-   "view": {
-    "ko": "금리 인상이 이어지면 AI 데이터센터 자금 조달이 막힐 수 있다고 경고. 지금 경제 여건은 주식에 불리하다고 봄.",
-    "en": "Warns AI data-center financing could hit a wall if the Fed keeps hiking; sees conditions as bad for equities."
-   },
-   "long": [],
-   "short": [
-    "BTC"
-   ],
-   "holdings": null,
-   "summary": {
-    "ko": "연준이 금리를 더 올리면 AI 관련 기업의 차입 비용이 11~15%까지 갈 수 있다고 경고했다. AI가 발전할수록 크립토에는 불리하다는 쪽에 베팅했고, 미국의 오픈소스 AI 규제가 무역전쟁을 부를 수 있다고도 했다.",
-    "en": "He warned AI-linked borrowing costs could reach 11–15% if the Fed hikes further, has bet against crypto as AI advances, and says US curbs on open-source AI could trigger a trade war."
-   },
-   "sources": [
-    {
-     "t": "Journal Arta · 12/15",
-     "u": "https://journalarta.com/en/2026/12/15/chamath-palihapitiya-ai-borrowing-costs-softbank/"
-    },
-    {
-     "t": "24/7 Wall St · 12/14",
-     "u": "https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/"
-    },
-    {
-     "t": "Stocktwits · 크립토",
-     "u": "https://stocktwits.com/news-articles/markets/cryptocurrency/chamath-palihapitiya-bets-against-crypto-burry-nvda-jitters-bitcoin-worth/cN5W25lR9tg"
-    }
-   ],
-   "bio": {
-    "ko": "페이스북 초기 임원 출신으로 벤처투자사 소셜캐피털을 세웠다. 2020~21년 스팩(SPAC) 붐을 이끌어 '스팩 왕'으로 불렸다. 인기 팟캐스트 All-In의 공동 진행자로, 시장·정책·AI에 대한 의견을 거침없이 낸다.",
-    "en": "Early Facebook executive who founded Social Capital and led the 2020–21 SPAC boom, earning the 'SPAC king' label. Co-hosts the All-In podcast and speaks bluntly on markets, policy and AI."
-   }
-  },
-  {
-   "id": "cuban",
-   "name": {
-    "ko": "마크 큐번",
-    "en": "Mark Cuban"
-   },
-   "org": {
-    "ko": "기업가·투자자",
-    "en": "Entrepreneur / investor"
-   },
-   "handle": "mcuban",
-   "style": {
-    "ko": "기업가",
-    "en": "Entrepreneur"
-   },
-   "stance": "bear",
-   "asof": "2026-11-27",
-   "view": {
-    "ko": "AI 열기와 빚이 시장을 버블로 밀고 있다고 보고 현금을 들고 기다리는 중.",
-    "en": "Sees AI hype and debt pushing markets into a bubble; holding cash and waiting."
-   },
-   "long": [],
-   "short": [],
-   "holdings": {
-    "ko": "현금 비중 확대 (본인 발언)",
-    "en": "Holding more cash (his own remarks)"
-   },
-   "summary": {
-    "ko": "11월 말 지금 증시가 버블이라며 현금을 쥐고 더 좋은 기회를 기다린다고 밝혔다. 애플·구글·마이크론, 심지어 비트코인까지 '밈 주식'처럼 거래된다고 꼬집었다. 12월 7일에는 X에 AI 에이전트가 오히려 일을 늘린다며 '에이전트 불안'을 토로했다.",
-    "en": "In late November he said the market is in a bubble and he is holding cash for better entries, calling Apple, Google, Micron and even Bitcoin 'meme stocks'. On Dec 7 he posted on X about 'agent anxiety' as AI agents pile up work."
-   },
-   "sources": [
-    {
-     "t": "FinanceBuzz · 11/27",
-     "u": "https://www.aol.com/articles/mark-cuban-says-were-stock-130000000.html"
-    },
-    {
-     "t": "FinanceBuzz · 밈 주식",
-     "u": "https://financebuzz.com/news/mark-cuban-investing-apple-google"
-    },
-    {
-     "t": "Inc · 12/07 X",
-     "u": "https://www.inc.com/kevin-haynes/mark-cuban-says-ai-agents-creating-more-work/91448280"
-    }
-   ],
-   "bio": {
-    "ko": "인터넷 기업 브로드캐스트닷컴을 닷컴 붐 때 야후에 팔아 억만장자가 됐다. NBA 댈러스 매버릭스 구단주, 창업 투자 프로그램 「샤크탱크」 투자자로 대중에게 알려졌다. 지금은 저가 약국 코스트플러스드럭스를 운영하며 시장과 AI에 대한 의견을 자주 낸다.",
-    "en": "Became a billionaire selling Broadcast.com to Yahoo in the dot-com boom. Known as the Dallas Mavericks owner and a Shark Tank investor; now runs Cost Plus Drugs and comments often on markets and AI."
-   }
-  },
-  {
-   "id": "brandt",
-   "name": {
-    "ko": "피터 브란트",
-    "en": "Peter Brandt"
-   },
-   "org": "Factor LLC",
-   "handle": "PeterLBrandt",
-   "style": {
-    "ko": "클래식 차트",
-    "en": "Classical charting"
-   },
-   "stance": "bear",
-   "asof": "2026-12-05",
-   "view": {
-    "ko": "비트코인 장기 차트가 '재앙을 기다리는 모양'이라고 경고. 코인 시장이 지금보다 절반 가까이 더 빠질 수 있다는 시나리오 제시.",
-    "en": "Warns Bitcoin's long-term chart 'looks like a disaster waiting'; sketches a scenario of crypto losing nearly half again."
-   },
-   "long": [
-    "GOLD"
-   ],
-   "short": [
-    "BTC"
-   ],
-   "holdings": null,
-   "summary": {
-    "ko": "12월 4일 X에 비트코인 전체 기간 차트를 올리며, 시장 해석 없이 차트만 읽으려 하지만 이 차트는 재앙을 기다리는 모양이라고 썼다. 다음 날에는 코인 시장 시가총액이 약 8,750억 달러까지 줄어드는 시나리오를 X에 올렸다. 지금보다 약 47% 낮은 수준이다.",
-    "en": "On Dec 4 he posted Bitcoin's all-time chart on X, saying he just reads charts and this one looks like a disaster waiting. The next day he posted a scenario taking total crypto market cap to about $875B, roughly 47% below current levels."
-   },
-   "sources": [
-    {
-     "t": "U.Today · 12/04 X",
-     "u": "https://u.today/veteran-trader-peter-brandt-issues-crucial-bitcoin-btc-warning-as-crypto-liquidations-hit-39"
-    },
-    {
-     "t": "TheCryptoUpdates · 12/05 X",
-     "u": "https://www.thecryptoupdates.com/peter-brandt-scenario-puts-bitcoin-at-23685-on-47-market-drop/"
-    },
-    {
-     "t": "Stocktwits · 4년 주기",
-     "u": "https://stocktwits.com/news-articles/markets/cryptocurrency/peter-brandt-says-btc-s-four-year-cycle-is-out-the-window-warns-a-slide-to-the-low-30-000s-would-be-the-doom-of-bitcoin/cNRR69rR9nE"
-    }
-   ],
-   "bio": {
-    "ko": "1975년부터 선물을 매매해 온 차트 분석의 원로. 삼각형·헤드앤숄더 같은 고전적 차트 패턴으로 추세를 잡는다. 1980년대 초 시카고 상품거래소 시절부터 이어진 경력으로, 지금은 비트코인과 금 차트에 대한 코멘트가 많다.",
-    "en": "A futures trader since 1975 and an elder of classical charting, riding trends from patterns like triangles and head-and-shoulders. These days he comments most on Bitcoin and gold charts."
-   }
-  },
-  {
-   "id": "tomlee",
-   "name": {
-    "ko": "톰 리",
-    "en": "Tom Lee"
-   },
-   "org": "Fundstrat",
-   "handle": "fundstrat",
-   "style": {
-    "ko": "매크로 전략가",
-    "en": "Macro strategist"
-   },
-   "stance": "bull",
-   "asof": "2026-12-14",
-   "view": {
-    "ko": "11월 조정은 거의 끝났고 연말 반등 뒤 2027년 말 S&P 500 8,900을 예상. 기술주가 이익 성장을 이끈다고 봄.",
-    "en": "Says the November correction is nearly over; sees a year-end rebound and the S&P 500 at 8,900 by end-2027, led by tech earnings."
-   },
-   "long": [
-    "SPX",
-    "NVDA",
-    "ETH"
-   ],
-   "short": [],
-   "cut": [],
-   "holdings": {
-    "ko": "Bitmine(이더리움 보유 기업) 회장",
-    "en": "Chairs Bitmine, an Ethereum treasury company"
-   },
-   "summary": {
-    "ko": "11월 30일 2027년 전망을 내고 S&P 500이 내년 말 8,900까지 오른다고 했다. 당시 종가보다 22% 높은 수준이다. 12월 11일에는 11월 20일 지수가 50일 평균선보다 약 10% 아래로 떨어진 것을 두고 팔 사람은 이미 다 팔았다고 했고, 12월 14일 CNBC에서는 이달 안에 강하게 반등할 것이라고 말했다.",
-    "en": "On Nov 30 he published his 2027 outlook, calling for the S&P 500 at 8,900 by end-2027, about 22% above that day's close. On Dec 11 he argued sellers had already sold after the index fell about 10% below its 50-day average on Nov 20, and on Dec 14 told CNBC he expects a strong turn this month."
-   },
-   "sources": [
-    {
-     "t": "CNBC · 11/30",
-     "u": "https://www.cnbc.com/2026/11/30/the-sp-500-is-in-a-correction-why-tom-lee-sees-the-index-surging-to-8900.html"
-    },
-    {
-     "t": "Wisevoter · 12/11",
-     "u": "https://wisevoter.com/world/us/2026/12/14/tom-lee-sp500-sellers-already-sold"
-    },
-    {
-     "t": "CNBC 영상 · 12/14",
-     "u": "https://www.cnbc.com/video/2026/12/14/fundstrats-tom-lee-on-sp-500-i-think-were-going-to-turn-around-strongly-this-month.html"
-    }
-   ],
-   "bio": {
-    "ko": "JP모건 수석 주식 전략가 출신으로 2014년 펀드스트랫을 공동 창업했다. 월가의 대표적인 강세론자로, 시장은 걱정의 벽을 타고 오른다는 지론을 편다. 2023·2024년 상승장을 맞혔지만 2022년 목표치는 크게 빗나갔다. 이더리움을 쌓는 상장사 Bitmine의 회장도 맡고 있다.",
-    "en": "Former chief equity strategist at JPMorgan who co-founded Fundstrat in 2014. One of Wall Street's best-known bulls, he argues stocks climb a wall of worry. Called the 2023 and 2024 rallies but badly missed in 2022. Also chairs Bitmine, a listed company that accumulates Ethereum."
-   }
-  },
-  {
-   "id": "oleary",
-   "name": {
-    "ko": "케빈 오리어리",
-    "en": "Kevin O'Leary"
-   },
-   "org": "O'Leary Ventures",
-   "handle": "kevinolearytv",
-   "style": {
-    "ko": "배당·장기 투자",
-    "en": "Dividends, long-term"
-   },
-   "stance": "bull",
-   "asof": "2026-12-16",
-   "view": {
-    "ko": "종목 고르기보다 저비용 인덱스 펀드 장기 보유를 권함. 전력·천연가스와 양자컴퓨팅을 다음 투자 테마로 꼽음.",
-    "en": "Favors long-term low-cost index funds over stock picking; names power, natural gas and quantum computing as the next themes."
-   },
-   "long": [
-    "SPX",
-    "QUANTUM",
-    "NATGAS"
-   ],
-   "short": [],
-   "cut": [],
-   "holdings": {
-    "ko": "본인 포트폴리오의 20% 넘게 전력·컴퓨팅 인프라 (본인 발언)",
-    "en": "Over 20% of his portfolio in power and computing infrastructure (his own remarks)"
-   },
-   "summary": {
-    "ko": "12월 11일 X에 서른 살에 10만 달러가 있다면 종목을 고르거나 타이밍을 재지 않고 저비용 인덱스 펀드에 넣어 두겠다고 썼다. 11월 30일에는 미국이 전력이 모자라다며 천연가스를 앞으로 3년간 가장 좋은 업종으로 꼽았고, 12월 16일에는 양자컴퓨팅 주가가 크게 떨어졌는데도 다음 큰 투자 테마라고 했다.",
-    "en": "On Dec 11 he wrote on X that with $100,000 at 30 he would skip stock picking and market timing for a low-cost index fund. On Nov 30 he called natural gas one of the best sectors for the next three years as the US runs short of power, and on Dec 16 named quantum computing the next big theme despite its slump."
-   },
-   "sources": [
-    {
-     "t": "TheStreet · 12/11 X",
-     "u": "https://www.thestreet.com/investing/kevin-oleary-says-he-could-turn-100k-into-1-million-at-30-by-using-greatest-advantage-you-have"
-    },
-    {
-     "t": "Benzinga · 12/16",
-     "u": "https://www.benzinga.com/markets/tech/26/12/64236704/kevin-oleary-calls-quantum-computing-next-major-investment-horizon-etfs-stocks"
-    },
-    {
-     "t": "24/7 Wall St · 천연가스",
-     "u": "https://247wallst.com/investing/2026/12/03/were-running-out-of-power-kevin-oleary-calls-natural-gas-one-of-the-best-sectors-to-invest-in-for-the-next-three-years-here-are-the-stocks-to-buy-if-hes-right/"
-    }
-   ],
-   "bio": {
-    "ko": "교육용 소프트웨어 회사를 키워 1999년 매텔에 팔며 큰돈을 벌었다. 미국 TV 쇼 '샤크 탱크'의 투자자로 유명하며 '미스터 원더풀'로 불린다. 배당을 중시하고, 한 종목은 포트폴리오의 5%, 한 업종은 20%를 넘기지 않는다는 원칙을 강조한다.",
-    "en": "Made his fortune building an educational software company he sold to Mattel in 1999. Best known as a 'Shark Tank' investor nicknamed 'Mr. Wonderful'. Emphasizes dividends and caps any stock at 5% and any sector at 20% of a portfolio."
-   }
-  },
-  {
-   "id": "raoulpal",
-   "name": {
-    "ko": "라울 팔",
-    "en": "Raoul Pal"
-   },
-   "org": "Real Vision",
-   "handle": "RaoulGMI",
-   "style": {
-    "ko": "매크로·크립토",
-    "en": "Macro & crypto"
-   },
-   "stance": "bull",
-   "asof": "2026-12-08",
-   "view": {
-    "ko": "지금 코인 시장은 공포가 가장 큰 사이클 바닥 구간이라고 봄. 정부가 결국 돈을 풀 수밖에 없어 좋은 자산을 남들이 팔 때 사라고 함.",
-    "en": "Sees crypto at a peak-fear cycle low; argues governments must keep printing, so own the best assets and buy when others sell."
-   },
-   "long": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "SUI"
-   ],
-   "short": [],
-   "cut": [],
-   "holdings": null,
-   "summary": {
-    "ko": "12월 2일 X에서 정부가 위기 때마다 돈을 찍어 내기 때문에 제대로 된 경기침체는 다시 오지 않을 것이라고 했다. 그 대가로 모두가 해마다 약 8%씩 화폐 가치 하락을 떠안는다고 봤다. 12월 6일에는 비트코인이 2017년 추세선보다 크게 아래에 있다며 역대 사이클 바닥이 있던 자리라고 썼고, 12월 8일에는 매매로는 부자가 될 수 없고 최고의 자산을 남들이 팔 때 사야 한다고 했다.",
-    "en": "On Dec 2 he argued on X that there will be no proper recession again because governments print at every crisis, leaving everyone paying about 8% a year in debasement. On Dec 6 he wrote Bitcoin sits far below its 2017 trend line, where past cycle lows formed, and on Dec 8 said trading won't make you rich; owning the best assets and buying when others sell will."
-   },
-   "sources": [
-    {
-     "t": "X · 12/08",
-     "u": "https://x.com/RaoulGMI/status/2130318926173135129"
-    },
-    {
-     "t": "X · 12/06",
-     "u": "https://x.com/RaoulGMI/status/2129673688329158996"
-    },
-    {
-     "t": "X · 12/02",
-     "u": "https://x.com/RaoulGMI/status/2128203884451738052"
-    }
-   ],
-   "bio": {
-    "ko": "골드만삭스에서 유럽 헤지펀드 영업을 이끌다 2004년 GLG의 글로벌 매크로 펀드를 함께 운용했고, 30대에 은퇴했다. 이후 금융 미디어 리얼비전을 세웠다. 유동성과 화폐 가치 하락이 모든 자산을 움직인다는 '에브리싱 코드'론을 펴며 코인 강세론을 이끈다.",
-    "en": "Ran European hedge-fund sales at Goldman Sachs and co-managed GLG's global macro fund before retiring in his 30s. Then founded the financial media company Real Vision. His 'Everything Code' thesis says liquidity and debasement drive all assets, making him a leading crypto bull."
-   }
-  },
-  {
-   "id": "joshbrown",
-   "name": {
-    "ko": "조시 브라운",
-    "en": "Josh Brown"
-   },
-   "org": "Ritholtz Wealth",
-   "handle": "ReformedBroker",
-   "style": {
-    "ko": "주도주 추세 추종",
-    "en": "Leadership & trend"
-   },
-   "stance": "bull",
-   "asof": "2026-12-17",
-   "view": {
-    "ko": "이번 하락은 적극적인 매도세 없는 느슨한 조정이라고 봄. 신고가를 쓰는 주도주 중 성장성과 방어력을 함께 갖춘 종목을 고름.",
-    "en": "Calls the pullback lazy, without committed sellers; picks leaders near highs that combine growth with defensiveness."
-   },
-   "long": [
-    "WELL",
-    "ICE",
-    "CME",
-    "NDAQ",
-    "SPOT"
-   ],
-   "short": [],
-   "cut": [],
-   "holdings": null,
-   "summary": {
-    "ko": "매주 '시장 최고의 종목' 목록을 갱신하며, 12월 14일 기준 146개 종목이 올라 있다. 12월 17일에는 고령자 주거 리츠 웰타워를 성장성과 방어력을 다 갖춘 종목으로 꼽았다. 12월 14일에는 변동성이 커질 때 수혜를 보는 ICE·CME 같은 거래소 주식의 반등을, 12월 7일에는 스포티파이와 라이브네이션을 다뤘다.",
-    "en": "Keeps a weekly 'Best Stocks in the Market' list, 146 names as of Dec 14. On Dec 17 he picked senior-housing REIT Welltower for its mix of secular growth and defensiveness. On Dec 14 he covered the rebound in exchanges ICE and CME as volatility rises, and on Dec 7 Spotify and Live Nation."
-   },
-   "sources": [
-    {
-     "t": "CNBC · 12/17",
-     "u": "https://www.cnbc.com/2026/12/17/josh-brown-says-this-best-stock-is-the-perfect-combination-of-secular-growth-and-defensiveness.html"
-    },
-    {
-     "t": "CNBC · 12/14",
-     "u": "https://www.cnbc.com/2026/12/14/josh-brown-best-stocks-ice-cme-group.html"
-    },
-    {
-     "t": "CNBC · 12/07",
-     "u": "https://www.cnbc.com/video/2026/12/07/josh-browns-best-stocks-in-the-market-spotify-and-live-nation.html"
-    }
-   ],
-   "bio": {
-    "ko": "증권사 브로커 시절의 관행을 고발한 블로그 '리폼드 브로커'로 이름을 알렸다. 2013년 배리 리톨츠와 리톨츠 웰스 매니지먼트를 세워 CEO를 맡고 있다. CNBC 고정 출연자이자 X에서 가장 활발한 월가 인물 중 한 명이다.",
-    "en": "Made his name with 'The Reformed Broker' blog, which exposed brokerage-industry practices. Co-founded Ritholtz Wealth Management with Barry Ritholtz in 2013 and serves as CEO. A CNBC regular and one of Wall Street's most active voices on X."
-   }
-  },
-  {
-   "id": "gross",
-   "name": {
-    "ko": "빌 그로스",
-    "en": "Bill Gross"
-   },
-   "org": "Private investor",
-   "handle": "real_bill_gross",
-   "style": {
-    "ko": "채권 왕",
-    "en": "Bond King"
-   },
-   "stance": "bear",
-   "asof": "2026-12-02",
-   "view": {
-    "ko": "빚이 너무 많아 장기 채권은 금리 5%로도 위험을 보상받지 못한다고 봄. 1년 만기 국채만 예외로 두고, 빚을 많이 지는 기술주도 경계.",
-    "en": "Says debt is too high for long bonds to be worth it even above 5%; only one-year T-bills are the exception, and he is wary of debt-heavy tech."
-   },
-   "long": [
-    "T-BILL"
-   ],
-   "short": [],
-   "cut": [],
-   "holdings": null,
-   "summary": {
-    "ko": "10월에 채권은 1년 만기 국채를 빼고 거의 다 피하라고 했다. 미국의 정부·주택·회사채 부채가 84조 달러에 달해 금융 시스템에 빚은 너무 많고 보호 장치는 너무 적다는 이유다. 빚을 내는 기술 기업 주식도 조심하라고 했다. 12월 2일 X에는 버핏 별세 뒤 핌코가 버핏과 멍거에게 초기 대출을 내준 일화를 올렸다.",
-    "en": "In October he told investors to avoid nearly all bonds except one-year T-bills, citing $84 trillion of US government, mortgage and corporate debt and too little protection in the system. He is also cautious on tech companies borrowing heavily. On Dec 2 he posted on X how PIMCO made an early loan to Buffett and Munger."
-   },
-   "sources": [
-    {
-     "t": "The Wealth Advisor · 10/16",
-     "u": "https://www.thewealthadvisor.com/article/bill-gross-says-dont-own-bonds-even-pimco-isnt-following-his-advice"
-    },
-    {
-     "t": "The Wealth Advisor · 12/02 X",
-     "u": "https://www.thewealthadvisor.com/article/bill-gross-recalls-how-pimco-helped-finance-warren-buffetts-insurance-empire"
-    },
-    {
-     "t": "Bill Gross X",
-     "u": "https://x.com/real_bill_gross"
-    }
-   ],
-   "bio": {
-    "ko": "1971년 핌코를 공동 창업해 세계 최대 채권 펀드를 키운 '채권 왕'. 토탈리턴펀드를 2,700억 달러 규모로 키웠고 2019년 은퇴했다. 지금은 개인 투자자로 X와 월간 투자 전망을 통해 금리·채권·배당주 의견을 낸다.",
-    "en": "The 'Bond King' who co-founded PIMCO in 1971 and grew its Total Return Fund to $270 billion. Retired in 2019. Now a private investor who shares views on rates, bonds and dividend stocks on X and in his investment outlooks."
-   }
-  },
-  {
-   "id": "minervini",
-   "name": {
-    "ko": "마크 미너비니",
-    "en": "Mark Minervini"
-   },
-   "org": "Minervini Private Access",
-   "handle": "markminervini",
-   "style": {
-    "ko": "성장주 모멘텀",
-    "en": "Growth momentum"
-   },
-   "stance": "none",
-   "asof": null,
-   "view": null,
-   "long": [],
-   "short": [],
-   "holdings": null,
-   "summary": null,
-   "sources": [],
-   "bio": {
-    "ko": "오닐 계열 성장주 모멘텀 트레이딩의 대표 주자. 1997년 미국 투자 챔피언십에서 연 155% 수익으로 우승했다. 실적이 좋아지는 주도주를 변동성 수축 패턴(VCP) 돌파 지점에서 사는 'SEPA' 전략을 만들었고, 『초수익 성장주 투자』를 썼다.",
-    "en": "A leading O'Neil-school growth momentum trader who won the 1997 US Investing Championship with a 155% return. Created the SEPA method of buying leaders with improving earnings as they break out of volatility contraction patterns (VCP)."
-   }
-  },
-  {
-   "id": "qullamaggie",
-   "name": {
-    "ko": "크리스찬 쿨라매기",
-    "en": "Kristjan Kullamägi"
-   },
-   "org": "Qullamaggie",
-   "handle": "Qullamaggie",
-   "style": {
-    "ko": "모멘텀 스윙",
-    "en": "Momentum swing"
-   },
-   "stance": "none",
-   "asof": null,
-   "view": null,
-   "long": [],
-   "short": [],
-   "holdings": null,
-   "summary": null,
-   "sources": [],
-   "bio": {
-    "ko": "스웨덴 출신 개인 트레이더. 작은 계좌를 수천억 원대로 키운 것으로 알려졌다. 강한 상승 후 횡보하다 다시 튀는 '브레이크아웃'과, 실적·뉴스로 갑자기 뜨는 '에피소딕 피벗' 매매를 방송과 블로그로 공개해 팬층이 두텁다.",
-    "en": "Swedish trader reported to have grown a small account into nine figures. Known for openly teaching breakout setups and 'episodic pivots' (sudden news- or earnings-driven moves) on streams and his blog."
-   }
-  },
-  {
-   "id": "kell",
-   "name": {
-    "ko": "올리버 켈",
-    "en": "Oliver Kell"
-   },
-   "org": {
-    "ko": "US 투자 챔피언십 우승자",
-    "en": "US Investing Champion"
-   },
-   "handle": "1charts6",
-   "style": {
-    "ko": "성장주 스윙",
-    "en": "Growth swing"
-   },
-   "stance": "none",
-   "asof": null,
-   "view": null,
-   "long": [],
-   "short": [],
-   "holdings": null,
-   "summary": null,
-   "sources": [],
-   "bio": {
-    "ko": "2020년 미국 투자 챔피언십 우승자로, 그해 941% 수익을 냈다. 오닐·미너비니 계열의 성장주 사이클을 가격 행동 중심으로 해석하는 'Cycle of Price Action' 개념을 강의한다.",
-    "en": "Winner of the 2020 US Investing Championship with a 941% return. Teaches his 'Cycle of Price Action' framework for timing growth stocks in the O'Neil–Minervini tradition."
-   }
-  },
-  {
-   "id": "zanger",
-   "name": {
-    "ko": "댄 지앙",
-    "en": "Dan Zanger"
-   },
-   "org": "ChartPattern.com",
-   "handle": "DanZanger",
-   "style": {
-    "ko": "차트 패턴",
-    "en": "Chart patterns"
-   },
-   "stance": "none",
-   "asof": null,
-   "view": null,
-   "long": [],
-   "short": [],
-   "holdings": null,
-   "summary": null,
-   "sources": [],
-   "bio": {
-    "ko": "닷컴 버블 때 약 1만 달러로 1,800만 달러 이상을 만들었다고 알려진 차트 패턴 트레이더. 컵앤핸들, 깃발 패턴 같은 돌파 매매에 집중하고, 뉴스레터 'ChartPattern'을 운영한다.",
-    "en": "Chart-pattern trader reported to have turned about $10K into more than $18M during the dot-com boom. Focuses on breakouts from cup-and-handle and flag patterns; runs the ChartPattern newsletter."
-   }
-  },
-  {
-   "id": "spier",
-   "name": {
-    "ko": "가이 스파이어",
-    "en": "Guy Spier"
-   },
-   "org": "Aquamarine",
-   "handle": "GSpier",
-   "style": {
-    "ko": "가치투자",
-    "en": "Value"
-   },
-   "stance": "none",
-   "asof": null,
-   "view": null,
-   "long": [],
-   "short": [],
-   "holdings": null,
-   "summary": null,
-   "sources": [],
-   "bio": {
-    "ko": "아쿠아마린 펀드를 운영하는 가치투자자. 2008년 파브라이와 함께 65만 달러에 버핏과의 점심을 낙찰받은 일로 유명하다. 저서 『The Education of a Value Investor』에서 버핏식 투자와 투자 심리를 다뤘다.",
-    "en": "Value investor who runs Aquamarine Fund. Famous for winning a 2008 charity lunch with Buffett alongside Pabrai for $650K. Wrote The Education of a Value Investor."
-   }
-  }
- ],
- "institutions": [
-  {
-   "id": "berkshire",
-   "name": {
-    "ko": "버크셔 해서웨이",
-    "en": "Berkshire Hathaway"
-   },
-   "who": {
-    "ko": "그렉 에이블 CEO",
-    "en": "CEO Greg Abel"
-   },
-   "filed": "2026-11-16",
-   "value": "$304.2B",
-   "count": 30,
-   "top": [
-    [
-     "AAPL",
-     25.0
-    ],
-    [
-     "AXP",
-     15.2
-    ],
-    [
-     "KO",
-     11.3
-    ],
-    [
-     "GOOGL",
-     8.9
+  "market": {
+    "spx": 7349.16,
+    "spxDate": "2026-12-21",
+    "items": [
+      {
+        "k": {
+          "ko": "S&P 500",
+          "en": "S&P 500"
+        },
+        "v": "7,349.16",
+        "chg": 0.66,
+        "d": "12/21",
+        "u": "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october"
+      },
+      {
+        "k": {
+          "ko": "나스닥",
+          "en": "Nasdaq"
+        },
+        "v": "25,017.28",
+        "chg": 0.52,
+        "d": "12/21",
+        "u": "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october"
+      },
+      {
+        "k": {
+          "ko": "코스피",
+          "en": "KOSPI"
+        },
+        "v": "5,153.66",
+        "chg": 2.26,
+        "d": "12/17",
+        "u": "https://www.ket.kr/news/article.html?no=42773"
+      },
+      {
+        "k": {
+          "ko": "미 10년물",
+          "en": "US 10Y"
+        },
+        "v": "5.01%",
+        "chg": null,
+        "note": {
+          "ko": "5% 돌파 (12/21)",
+          "en": "above 5% (12/21)"
+        },
+        "d": "12/21",
+        "u": "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october"
+      },
+      {
+        "k": {
+          "ko": "미 기준금리",
+          "en": "Fed funds"
+        },
+        "v": "4.00–4.25%",
+        "chg": null,
+        "note": {
+          "ko": "12/9 인상",
+          "en": "hiked 12/9"
+        },
+        "d": "12/09",
+        "u": "https://journalarta.com/en/2026/12/15/chamath-palihapitiya-ai-borrowing-costs-softbank/"
+      },
+      {
+        "k": {
+          "ko": "비트코인",
+          "en": "Bitcoin"
+        },
+        "v": "$44,843",
+        "chg": null,
+        "note": {
+          "ko": "일간 종가",
+          "en": "daily close"
+        },
+        "d": "12/17",
+        "u": "https://www.tokenpost.com/news/investing/77852"
+      }
     ]
-   ],
-   "adds": [
-    {
-     "ko": "BSP 신규",
-     "en": "BSP new"
-    },
-    "LEN +99%",
-    "DAL +12%"
-   ],
-   "cuts": [
-    "COF −62%",
-    "BAC",
-    "KR −10%"
-   ],
-   "note": {
-    "ko": "상위 5개 종목은 그대로 뒀다. 13F에는 안 나오지만 같은 분기에 자사주를 사상 최대인 96억 달러어치 샀다.",
-    "en": "Left its five largest holdings alone; outside the 13F it bought back a record $9.6B of its own stock."
-   },
-   "sources": [
-    {
-     "t": "Acquirer's Multiple",
-     "u": "https://acquirersmultiple.com/2026/05/greg-abels-berkshire-hathaway-portfolio-biggest-buys-sells-and-top-holdings-revealed/"
-    },
-    {
-     "t": "Benzinga",
-     "u": "https://www.benzinga.com/node/63324690"
-    }
-   ]
   },
-  {
-   "id": "bridgewater",
-   "name": {
-    "ko": "브리지워터",
-    "en": "Bridgewater Associates"
-   },
-   "who": {
-    "ko": "매크로 헤지펀드",
-    "en": "Macro hedge fund"
-   },
-   "filed": "2026-11-16",
-   "value": "$23.0B",
-   "count": 974,
-   "top": [
-    [
-     "SPY",
-     11.3
-    ],
-    [
-     "IVV",
-     5.0
-    ],
-    [
-     "NVDA",
-     2.7
-    ],
-    [
-     "AVGO",
-     2.0
-    ],
-    [
-     "LRCX",
-     1.5
-    ]
-   ],
-   "adds": [
-    "QCOM",
-    "MU",
-    "APP",
-    "SNDK"
-   ],
-   "cuts": [
-    "NVDA −30%",
-    "GOOGL",
-    "AMZN",
+  "investors": [
     {
-     "ko": "UNP 전량 매도",
-     "en": "UNP exit"
+      "id": "ackman",
+      "name": {
+        "ko": "빌 애크먼",
+        "en": "Bill Ackman"
+      },
+      "org": "Pershing Square",
+      "handle": "BillAckman",
+      "style": {
+        "ko": "행동주의",
+        "en": "Activist"
+      },
+      "stance": "bull",
+      "asof": "2026-12-17",
+      "view": {
+        "ko": "자신이 잘 아는 종목들이 '어처구니없이 싸다'고 봄. 연초 67% 급락한 패니메이·프레디맥도 내년 초 정부 조치를 기대하며 계속 들고 감.",
+        "en": "Calls the stocks he knows 'stupid cheap', and keeps holding Fannie Mae and Freddie Mac after a 67% YTD drop, expecting government action early next year."
+      },
+      "long": [
+        "FNMA",
+        "FMCC",
+        "UBER",
+        "AMZN",
+        "META",
+        "NFLX"
+      ],
+      "short": [],
+      "holdings": {
+        "ko": "13F(9월 30일 기준) 외부 투자 상위: Uber·Amazon·Microsoft·Meta. Microsoft 약 35% 축소, Netflix 확대",
+        "en": "Top outside stakes in 13F (Sep 30): Uber, Amazon, Microsoft, Meta; Microsoft cut ~35%, Netflix added"
+      },
+      "summary": {
+        "ko": "12월 17일 X에서 올해 패니메이·프레디맥을 1,800만 주 더 사서 합계 2억 주 넘게 들고 있다고 밝혔다. 두 종목은 정부 발표가 없고 연말 절세 매도가 겹쳐 올해 67% 떨어졌지만, 정부가 내년 초부터 두 회사 문제를 다룰 것으로 본다고 했다. 다만 재무부 우선주를 보통주로 바꾸면 주가가 영구적으로 훼손된다고 경고했다. 하루 전에는 자신이 지켜보는 종목들이 '어처구니없이 싸다'고 했다.",
+        "en": "On Dec 17 he said on X his fund added 18 million Fannie Mae and Freddie Mac shares this year and holds over 200 million in total. The two fell 67% this year amid no government news and year-end tax selling, but he expects the administration to take them up early next year, while warning that converting Treasury's senior preferred into common would permanently hurt the shares. A day earlier he called the stocks he follows 'stupid cheap'."
+      },
+      "sources": [
+        {
+          "t": "24/7 Wall St · 12/17 X",
+          "u": "https://247wallst.com/investing/2026/12/18/bill-ackman-kept-buying-fannie-mae-and-freddie-mac-stock-as-they-fell-67/"
+        },
+        {
+          "t": "Motley Fool · 12/16 X",
+          "u": "https://www.fool.com/investing/2026/12/17/bill-ackman-just-called-the-market-bottom-time-to-buy/"
+        },
+        {
+          "t": "Journal Arta · 12/16",
+          "u": "https://journalarta.com/en/2026/12/18/bill-ackman-calls-stocks-he-knows-stupid-cheap-as-ai-doubts-weigh-on-markets/"
+        }
+      ],
+      "bio": {
+        "ko": "2004년 퍼싱스퀘어를 세운 행동주의 헤지펀드 매니저. 10개 안팎의 대형 우량주에 집중 투자하고 경영진에게 변화를 요구한다. 2020년 코로나 폭락 직전 약 2,700만 달러짜리 신용 헤지로 26억 달러를 번 거래가 유명하다.",
+        "en": "Activist manager who founded Pershing Square in 2004. Runs a concentrated book of about ten large quality companies and pushes management for change. Best known for turning a roughly $27M credit hedge into $2.6B just before the 2020 Covid crash."
+      },
+      "cut": [
+        "MSFT",
+        "QSR"
+      ]
+    },
+    {
+      "id": "wood",
+      "name": {
+        "ko": "캐시 우드",
+        "en": "Cathie Wood"
+      },
+      "org": "ARK Invest",
+      "handle": "CathieDWood",
+      "style": {
+        "ko": "파괴적 혁신",
+        "en": "Disruptive innovation"
+      },
+      "stance": "bull",
+      "asof": "2026-12-17",
+      "view": {
+        "ko": "하락장에서 혁신주·크립토 관련주를 계속 매수하고, 많이 오른 대형 기술주는 줄이는 중.",
+        "en": "Keeps buying innovation and crypto-linked names into weakness while trimming big tech winners."
+      },
+      "long": [
+        "ACHR",
+        "COIN",
+        "CRCL",
+        "ABSI",
+        "XE",
+        "CRSP",
+        "BEAM",
+        "KTOS",
+        "SPCX"
+      ],
+      "short": [],
+      "holdings": {
+        "ko": "SpaceX가 ARKK의 약 9.8% (12/11 기준)",
+        "en": "SpaceX ≈ 9.8% of ARKK (as of 12/11)"
+      },
+      "cut": [
+        "NVDA",
+        "META",
+        "AMZN",
+        "SHOP",
+        "PLTR",
+        "CDNA"
+      ],
+      "summary": {
+        "ko": "12월 17일 ARKK로 Archer Aviation 약 90만 주(약 250만 달러)를 샀고, 이날 ARKK의 유일한 매매였다. 올해 64% 빠진 종목을 다시 담은 것. 12월 16일엔 Absci를 약 880만 달러어치 더 사고 Nvidia·Meta·Amazon·Palantir·Shopify를 조금씩 줄였으며, 15일엔 Coinbase·Circle을 사고 Nvidia를 약 4,200만 달러어치 팔았다.",
+        "en": "On Dec 17 ARKK bought about 902K Archer Aviation shares (~$2.5M), its only trade that day, adding to a stock down 64% this year. On Dec 16 it bought about $8.8M more of Absci while trimming Nvidia, Meta, Amazon, Palantir and Shopify; on Dec 15 it bought Coinbase and Circle and sold about $42M of Nvidia."
+      },
+      "sources": [
+        {
+          "t": "24/7 Wall St · 12/17 매매",
+          "u": "https://247wallst.com/investing/2026/12/18/cathie-wood-bought-2-5-million-of-archer-aviation-with-the-stock-down-64-this-year-heres-what-it-means-for-a-62-year-old-with-150000-in-archer"
+        },
+        {
+          "t": "Stocktwits · 12/16 매매",
+          "u": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-absi-stock-for-a-second-day-offloads-nvda-amzn-meta-pltr-shop/cNdcRjmRacO"
+        },
+        {
+          "t": "Crypto Times · 12/15 매매",
+          "u": "https://www.cryptotimes.io/2026/12/16/cathie-wood-buys-coinbase-circle-dip-while-ark-sells-nvidia-meta/"
+        }
+      ],
+      "bio": {
+        "ko": "2014년 ARK 인베스트를 세웠다. AI, 로봇, 유전체, 블록체인 같은 '파괴적 혁신' 기업에 5년 이상 내다보고 투자한다. 매매 내역을 매일 공개하는 것으로 유명하고, 2020년 ARKK가 급등하며 스타가 됐지만 이후 큰 변동성도 겪었다.",
+        "en": "Founded ARK Invest in 2014 to back 'disruptive innovation' (AI, robotics, genomics, blockchain) on a five-plus-year horizon. Publishes trades daily. ARKK's 2020 surge made her a star, followed by deep drawdowns."
+      }
+    },
+    {
+      "id": "gerstner",
+      "name": {
+        "ko": "브래드 거스트너",
+        "en": "Brad Gerstner"
+      },
+      "org": "Altimeter",
+      "handle": "altcap",
+      "style": {
+        "ko": "테크 성장",
+        "en": "Tech growth"
+      },
+      "stance": "bull",
+      "asof": "2026-12-11",
+      "view": {
+        "ko": "AI 장기 강세 유지. Nvidia가 이익의 10배 아래로 싸졌다고 보면서도 5~6월에 대부분 팔아 비중은 작음.",
+        "en": "Still long-term bullish on AI; says Nvidia is now under 10x earnings, though Altimeter sold most of its book in May–June."
+      },
+      "long": [
+        "ANT"
+      ],
+      "short": [],
+      "cut": [
+        "NVDA",
+        "META"
+      ],
+      "holdings": {
+        "ko": "13F에서 Nvidia가 1위였으나 비중을 줄이는 중으로 보도됨",
+        "en": "Nvidia was #1 in its 13F; reported to be trimming"
+      },
+      "summary": {
+        "ko": "12월 11일 CNBC에서 Nvidia가 230달러일 때보다 훨씬 싸져 이익의 10배 아래라고 했다. 젠슨 황에 대해서는 법 위에 있는 사람은 없고 판단 실수도 있었지만 계속 회사를 이끌게 하겠다고 했다. 알티미터는 5~6월에 이 종목을 포함해 포트폴리오 대부분을 팔았다고 밝혔다. 11월에는 AI 경쟁을 2005년의 구글에 비유했다.",
+        "en": "On CNBC on Dec 11 he said Nvidia is far cheaper than at $230, now under 10x earnings. On Jensen Huang he said no one is above the law and there were lapses in judgment, but he would keep him running the company. He said Altimeter sold most of its portfolio, including Nvidia, in May and June. In November he likened the AI race to Google in 2005."
+      },
+      "sources": [
+        {
+          "t": "24/7 Wall St · 12/11 CNBC",
+          "u": "https://247wallst.com/investing/2026/12/11/brad-gerstner-says-nvidia-is-trading-at-under-10-times-earnings-after-its-latest-selloff/"
+        },
+        {
+          "t": "CNBC 영상 · 12/11",
+          "u": "https://www.cnbc.com/video/2026/12/11/altimeters-brad-gerstner-on-jensen-huang-not-a-single-person-has-alleged-that-he-violated-the-law.html"
+        },
+        {
+          "t": "24/7 Wall St · 11/16",
+          "u": "https://www.webull.com/news/15936197983060992"
+        }
+      ],
+      "bio": {
+        "ko": "테크 전문 투자사 알티미터 캐피털의 창업자. 상장 주식과 비상장 기업에 함께 투자하며, 클라우드·AI 인프라 같은 장기 테크 흐름에 크게 베팅한다. CNBC와 팟캐스트에서 AI 투자 논리를 자주 설명한다.",
+        "en": "Founder of Altimeter Capital, investing across public and private tech with big bets on long-run shifts like cloud and AI infrastructure. A frequent voice on CNBC and podcasts on the AI investment case."
+      }
+    },
+    {
+      "id": "burry",
+      "name": {
+        "ko": "마이클 버리",
+        "en": "Michael Burry"
+      },
+      "org": "Cassandra Unchained (Substack)",
+      "handle": "michaeljburry",
+      "style": {
+        "ko": "역발상 가치",
+        "en": "Contrarian value"
+      },
+      "stance": "neutral",
+      "asof": "2026-12-16",
+      "view": {
+        "ko": "미국 주식 전체는 여전히 비싸다고 보지만, Nvidia 숏을 접고 소비재·주택금융주 롱을 늘림.",
+        "en": "Still calls US valuations very high, but has closed his Nvidia short and added consumer and housing-finance longs."
+      },
+      "long": [
+        "NVDA",
+        "BKNG",
+        "DECK",
+        "BIRK",
+        "FNMA",
+        "FMCC",
+        "JD",
+        "TCEHY"
+      ],
+      "short": [
+        "PLTR"
+      ],
+      "holdings": {
+        "ko": "13F 의무 없음 (Scion 등록 말소). 서브스택 공개분 기준",
+        "en": "No 13F (Scion deregistered); based on Substack disclosures"
+      },
+      "summary": {
+        "ko": "12월 16일 서브스택 글에서 남은 Nvidia 풋을 모두 정리하고 장기 콜옵션을 샀다고 밝혔다. Booking·Deckers·Birkenstock 같은 소비재주와 패니메이·프레디맥 비중도 늘렸고, 1월에 일부 소비재주가 반등할 수 있다고 봤다. 12월 8일 연말 점검에서는 64개 종목 중 한 곳만 싸다고 할 만큼 미국 주가가 매우 비싸다고 했다.",
+        "en": "In a Dec 16 Substack post he said he closed his remaining Nvidia puts and bought long-dated calls. He also added to consumer names like Booking, Deckers and Birkenstock plus Fannie Mae and Freddie Mac, seeing room for a January bounce in some consumer stocks. His Dec 8 year-end review found only one of 64 stocks cheap, calling US valuations extremely high."
+      },
+      "sources": [
+        {
+          "t": "Invezz · 12/16 서브스택",
+          "u": "https://invezz.com/news/2026/12/16/michael-burry-exits-nvidia-puts-buys-long-dated-calls-and-consumer-stocks/"
+        },
+        {
+          "t": "KuCoin · 12/08",
+          "u": "https://www.kucoin.com/news/flash/michael-burry-s-year-end-review-only-1-of-64-stocks-below-iv15-u-s-market-valuations-extremely-high"
+        },
+        {
+          "t": "Benzinga · Booking",
+          "u": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64046724/michael-burry-buys-this-new-stock"
+        }
+      ],
+      "bio": {
+        "ko": "2008년 서브프라임 붕괴에 베팅해 큰 수익을 내 영화 「빅쇼트」의 실제 주인공이 됐다. 버블을 경고하는 역발상 투자로 유명하다. 2025년 말 헤지펀드 사이언을 정리한 뒤 유료 서브스택 'Cassandra Unchained'로 견해와 포지션을 공개한다.",
+        "en": "Profited from the 2008 subprime collapse and became the real-life lead of The Big Short. Known for contrarian bubble calls. After closing Scion in late 2025 he shares views and positions through his paid Substack, Cassandra Unchained."
+      },
+      "cut": []
+    },
+    {
+      "id": "chanos",
+      "name": {
+        "ko": "짐 차노스",
+        "en": "Jim Chanos"
+      },
+      "org": "Kynikos",
+      "handle": "WallStCynic",
+      "style": {
+        "ko": "공매도",
+        "en": "Short seller"
+      },
+      "stance": "neutral",
+      "asof": "2026-12-11",
+      "view": {
+        "ko": "S&P 500은 적정 가격이라 롱, 상장 사모펀드 운용사는 숏. 시장 붕괴가 아니라 비유동성 자산의 재평가에 베팅.",
+        "en": "Long the S&P 500 as fairly priced, short listed private-equity managers: a bet on repricing illiquidity, not a crash."
+      },
+      "long": [
+        "SPX"
+      ],
+      "short": [
+        "PE",
+        "SPCX",
+        "TSLA",
+        "FRHC"
+      ],
+      "holdings": null,
+      "summary": {
+        "ko": "12월 11일 상장 사모펀드 운용사들을 공매도 중이라고 밝혔다. 사모신용 시장이 1980년대 정크본드 붐과 닮았다는 이유다. 지금이 1999년 같은 국면이라며 SpaceX·Tesla도 숏 목록에 올렸고, 어떤 AI 기업도 Nvidia보다 비싸면 안 된다고 했다.",
+        "en": "On Dec 11 he said he is short listed private-equity firms, likening private credit to the 1980s junk-bond boom. He sees a '1999-type moment', counts SpaceX and Tesla among his shorts, and says no AI company should trade above Nvidia's valuation."
+      },
+      "sources": [
+        {
+          "t": "Coinotag · 12/12",
+          "u": "https://en.coinotag.com/jim-chanos-short-private-equity-long-sp-500"
+        },
+        {
+          "t": "Newsquawk",
+          "u": "https://www.newsquawk.com/headlines/investor-jim-chanos-has-a-small-short-position-in-freedom-holding-frhc"
+        },
+        {
+          "t": "Benzinga",
+          "u": "https://www.webull.com/news/15322411233076224"
+        }
+      ],
+      "bio": {
+        "ko": "1985년 공매도 전문 펀드 키니코스를 세웠고, 2001년 엔론의 회계 문제를 일찍 짚어 낸 공매도의 대가. 과열된 업종과 회계가 의심스러운 기업을 찾아 숏을 건다. 2023년 헤지펀드를 정리하고 이후에는 개인 계좌 위주로 운용한다.",
+        "en": "Founded short-selling firm Kynikos in 1985 and famously flagged Enron's accounting early. Hunts overheated sectors and questionable accounting. Wound down his hedge funds in 2023 and now runs mostly separate accounts."
+      }
+    },
+    {
+      "id": "pabrai",
+      "name": {
+        "ko": "모니시 파브라이",
+        "en": "Mohnish Pabrai"
+      },
+      "org": "Pabrai Funds (Dalal Street)",
+      "handle": "MohnishPabrai",
+      "style": {
+        "ko": "집중 가치투자",
+        "en": "Concentrated value"
+      },
+      "stance": "neutral",
+      "asof": "2026-11-13",
+      "view": {
+        "ko": "시장 전망보다 종목 단위. 석탄·해양 시추 같은 경기순환 자산에 집중.",
+        "en": "Bottom-up rather than market calls; concentrated in cyclicals like coal and offshore drilling."
+      },
+      "long": [
+        "HCC",
+        "RIG",
+        "AMR",
+        "KSPI"
+      ],
+      "short": [],
+      "holdings": {
+        "ko": "Warrior Met Coal 45.4% · Transocean 41.2% · Alpha Met 7.9% (13F, 2026년 9월 30일 기준)",
+        "en": "Warrior Met Coal 45.4% · Transocean 41.2% · Alpha Met 7.9% (13F, Sep 30)"
+      },
+      "summary": {
+        "ko": "11월 13일 제출한 13F에 미국 주식 4종목, 3억 6천만 달러가 담겼다. Transocean을 약 40% 늘렸고 Kaspi.kz 비중을 크게 키웠다. 미국 밖 투자는 13F에 나오지 않는다.",
+        "en": "His Nov 13 13F shows four US stocks worth $362M. He added about 40% to Transocean and sharply built up Kaspi.kz. Non-US holdings don't appear in a 13F."
+      },
+      "sources": [
+        {
+          "t": "Arincen · 13F",
+          "u": "https://en.arincen.com/funds/mohnish-pabrai-dalal-street"
+        },
+        {
+          "t": "aktiencheck · Q3",
+          "u": "https://aktiencheck.de/depot/mohnish-pabrai"
+        }
+      ],
+      "bio": {
+        "ko": "버핏 방식을 충실히 따르는 가치투자자로, 저서 『The Dhandho Investor』로 알려졌다. 아주 적은 종목에 크게 집중하고, 손실 위험은 작고 수익 가능성은 큰 기회를 찾는다. 최근 몇 년은 석탄·해양 시추처럼 시장이 외면한 경기순환주에 크게 베팅했다.",
+        "en": "A Buffett-style value investor known for The Dhandho Investor. Runs very concentrated bets seeking low-risk, high-upside setups, lately in out-of-favor cyclicals like coal and offshore drilling."
+      }
+    },
+    {
+      "id": "dalio",
+      "name": {
+        "ko": "레이 달리오",
+        "en": "Ray Dalio"
+      },
+      "org": {
+        "ko": "브리지워터 창업자 (2025년 지분·이사직 정리)",
+        "en": "Bridgewater founder (left in 2025)"
+      },
+      "handle": "RayDalio",
+      "style": {
+        "ko": "매크로",
+        "en": "Macro"
+      },
+      "stance": "bear",
+      "asof": "2026-12-10",
+      "view": {
+        "ko": "빚이 너무 많은 정부는 결국 부도 대신 화폐 가치를 떨어뜨린다고 봄. 채권보다 금을 선호.",
+        "en": "Heavily indebted governments devalue rather than default; prefers gold over bonds."
+      },
+      "long": [
+        "GOLD"
+      ],
+      "short": [],
+      "holdings": {
+        "ko": "브리지워터는 더 이상 달리오가 직접 운용하지 않음 → 기관 탭 참고",
+        "en": "Bridgewater is no longer run by Dalio → see Institutions"
+      },
+      "summary": {
+        "ko": "12월 10일 X에 싱가포르 GIC 전 최고투자책임자와 나눈 대화 영상을 올렸다. 부채가 감당할 수 없는 수준이 되면 정부는 거의 언제나 부도보다 화폐 가치 절하를 택한다고 했다. 미국의 2조 달러 재정적자와 GDP 대비 100%에 이른 국가부채를 근거로 들며, 그 대비책으로 금을 꼽았다.",
+        "en": "On Dec 10 he posted on X a clip of his talk with GIC's former CIO, arguing that governments facing unsustainable debt almost always devalue rather than default. He pointed to America's $2T deficit and debt near 100% of GDP, and named gold as his hedge."
+      },
+      "sources": [
+        {
+          "t": "Benzinga · 12/10 X",
+          "u": "https://www.benzinga.com/markets/macro-economic-events/26/12/64065864/ray-dalio-warns-us-debt-currency-devaluation-gold-hedge"
+        },
+        {
+          "t": "Fortune · 12/16",
+          "u": "https://fortune.com/2026/12/16/ray-dalio-says-heavily-indebted-countries-like-the-u-s-wont-default-instead-theyll-devalue-their-currency-as-inflation-runs-rampant/"
+        },
+        {
+          "t": "Yahoo Finance",
+          "u": "https://finance.yahoo.com/economy/policy/articles/ray-dalio-says-heavily-indebted-223004279.html"
+        }
+      ],
+      "bio": {
+        "ko": "1975년 세계 최대 헤지펀드 브리지워터를 세운 매크로 투자자. 경제를 '부채 사이클'로 설명하고, 경기와 상관없이 버티는 '올웨더' 포트폴리오를 만들었다. 저서 『원칙』으로도 유명하며, 2025년 브리지워터 지분과 이사직을 모두 정리했다.",
+        "en": "Founded Bridgewater, the world's largest hedge fund, in 1975. Frames the economy through debt cycles and created the All Weather portfolio. Author of Principles; fully exited Bridgewater's ownership and board in 2025."
+      }
+    },
+    {
+      "id": "chamath",
+      "name": {
+        "ko": "차마스 팔리하피티야",
+        "en": "Chamath Palihapitiya"
+      },
+      "org": "Social Capital · All-In",
+      "handle": "chamath",
+      "style": {
+        "ko": "벤처·테크",
+        "en": "Venture / tech"
+      },
+      "stance": "bear",
+      "asof": "2026-12-18",
+      "view": {
+        "ko": "AI 붐이 꺾이면 미국 경기침체로 번질 수 있다고 경고. 다만 Nvidia는 닷컴 버블과 다르다고 봄.",
+        "en": "Warns an AI unwind could drag the US into recession, though he sees Nvidia as different from the dot-com bust."
+      },
+      "long": [],
+      "short": [
+        "BTC"
+      ],
+      "holdings": null,
+      "summary": {
+        "ko": "12월 18일 X에 자신의 회사 8090이 SpaceX의 AI 부문에 처음으로 수백만 달러대(7자리) 구매 주문을 냈다며, 앞으로 이 비용이 더 늘 것 같다고 썼다. 하루 전 12월 17일 X 글에서는 AI가 성장의 큰 몫을 차지하는 만큼 AI 붐이 꺾이면 침체로 이어질 수 있다고 경고했다. 다만 H100 임대료가 크게 올랐다며 Nvidia 수요는 아직 탄탄하다고 봤다.",
+        "en": "On Dec 18 he posted on X that his company 8090 signed its first seven-figure purchase order with SpaceX's AI unit and expects that bill to grow. A day earlier, on Dec 17, he warned on X that since AI drives much of growth, an AI unwind could tip the US into recession, while noting Nvidia demand remains firm as H100 rental rates climb."
+      },
+      "sources": [
+        {
+          "t": "Benzinga · 12/18 X",
+          "u": "https://www.benzinga.com/markets/prediction-markets/26/12/64334589/chamath-spacexai-seven-figure-order"
+        },
+        {
+          "t": "Stocktwits · 12/17 X",
+          "u": "https://stocktwits.com/news-articles/markets/equity/chamath-palihapitiya-ai-downward-spiral-risks-recession-nvidia-chip-demand-defies-dot-com-fears/cNddaWbRaPJ"
+        },
+        {
+          "t": "Journal Arta · 12/15",
+          "u": "https://journalarta.com/en/2026/12/15/chamath-palihapitiya-ai-borrowing-costs-softbank/"
+        }
+      ],
+      "bio": {
+        "ko": "페이스북 초기 임원 출신으로 벤처투자사 소셜캐피털을 세웠다. 2020~21년 스팩(SPAC) 붐을 이끌어 '스팩 왕'으로 불렸다. 인기 팟캐스트 All-In의 공동 진행자로, 시장·정책·AI에 대한 의견을 거침없이 낸다.",
+        "en": "Early Facebook executive who founded Social Capital and led the 2020–21 SPAC boom, earning the 'SPAC king' label. Co-hosts the All-In podcast and speaks bluntly on markets, policy and AI."
+      }
+    },
+    {
+      "id": "cuban",
+      "name": {
+        "ko": "마크 큐번",
+        "en": "Mark Cuban"
+      },
+      "org": {
+        "ko": "기업가·투자자",
+        "en": "Entrepreneur / investor"
+      },
+      "handle": "mcuban",
+      "style": {
+        "ko": "기업가",
+        "en": "Entrepreneur"
+      },
+      "stance": "bear",
+      "asof": "2026-12-07",
+      "view": {
+        "ko": "AI 열기와 빚이 시장을 버블로 밀고 있다고 보고 현금을 들고 기다리는 중.",
+        "en": "Sees AI hype and debt pushing markets into a bubble; holding cash and waiting."
+      },
+      "long": [],
+      "short": [],
+      "holdings": {
+        "ko": "현금 비중 확대 (본인 발언)",
+        "en": "Holding more cash (his own remarks)"
+      },
+      "summary": {
+        "ko": "11월 말 지금 증시가 버블이라며 현금을 쥐고 더 좋은 기회를 기다린다고 밝혔다. 애플·구글·마이크론, 심지어 비트코인까지 '밈 주식'처럼 거래된다고 꼬집었다. 12월 7일에는 X에 AI 에이전트가 오히려 일을 늘린다며 '에이전트 불안'을 토로했다.",
+        "en": "In late November he said the market is in a bubble and he is holding cash for better entries, calling Apple, Google, Micron and even Bitcoin 'meme stocks'. On Dec 7 he posted on X about 'agent anxiety' as AI agents pile up work."
+      },
+      "sources": [
+        {
+          "t": "FinanceBuzz · 11/27",
+          "u": "https://www.aol.com/articles/mark-cuban-says-were-stock-130000000.html"
+        },
+        {
+          "t": "FinanceBuzz · 밈 주식",
+          "u": "https://financebuzz.com/news/mark-cuban-investing-apple-google"
+        },
+        {
+          "t": "Inc · 12/07 X",
+          "u": "https://www.inc.com/kevin-haynes/mark-cuban-says-ai-agents-creating-more-work/91448280"
+        }
+      ],
+      "bio": {
+        "ko": "인터넷 기업 브로드캐스트닷컴을 닷컴 붐 때 야후에 팔아 억만장자가 됐다. NBA 댈러스 매버릭스 구단주, 창업 투자 프로그램 「샤크탱크」 투자자로 대중에게 알려졌다. 지금은 저가 약국 코스트플러스드럭스를 운영하며 시장과 AI에 대한 의견을 자주 낸다.",
+        "en": "Became a billionaire selling Broadcast.com to Yahoo in the dot-com boom. Known as the Dallas Mavericks owner and a Shark Tank investor; now runs Cost Plus Drugs and comments often on markets and AI."
+      }
+    },
+    {
+      "id": "brandt",
+      "name": {
+        "ko": "피터 브란트",
+        "en": "Peter Brandt"
+      },
+      "org": "Factor LLC",
+      "handle": "PeterLBrandt",
+      "style": {
+        "ko": "클래식 차트",
+        "en": "Classical charting"
+      },
+      "stance": "bear",
+      "asof": "2026-12-05",
+      "view": {
+        "ko": "비트코인 장기 차트가 '재앙을 기다리는 모양'이라고 경고. 코인 시장이 지금보다 절반 가까이 더 빠질 수 있다는 시나리오 제시.",
+        "en": "Warns Bitcoin's long-term chart 'looks like a disaster waiting'; sketches a scenario of crypto losing nearly half again."
+      },
+      "long": [
+        "GOLD"
+      ],
+      "short": [
+        "BTC"
+      ],
+      "holdings": null,
+      "summary": {
+        "ko": "12월 4일 X에 비트코인 전체 기간 차트를 올리며, 시장 해석 없이 차트만 읽으려 하지만 이 차트는 재앙을 기다리는 모양이라고 썼다. 다음 날에는 코인 시장 시가총액이 약 8,750억 달러까지 줄어드는 시나리오를 X에 올렸다. 지금보다 약 47% 낮은 수준이다.",
+        "en": "On Dec 4 he posted Bitcoin's all-time chart on X, saying he just reads charts and this one looks like a disaster waiting. The next day he posted a scenario taking total crypto market cap to about $875B, roughly 47% below current levels."
+      },
+      "sources": [
+        {
+          "t": "U.Today · 12/04 X",
+          "u": "https://u.today/veteran-trader-peter-brandt-issues-crucial-bitcoin-btc-warning-as-crypto-liquidations-hit-39"
+        },
+        {
+          "t": "TheCryptoUpdates · 12/05 X",
+          "u": "https://www.thecryptoupdates.com/peter-brandt-scenario-puts-bitcoin-at-23685-on-47-market-drop/"
+        },
+        {
+          "t": "Stocktwits · 4년 주기",
+          "u": "https://stocktwits.com/news-articles/markets/cryptocurrency/peter-brandt-says-btc-s-four-year-cycle-is-out-the-window-warns-a-slide-to-the-low-30-000s-would-be-the-doom-of-bitcoin/cNRR69rR9nE"
+        }
+      ],
+      "bio": {
+        "ko": "1975년부터 선물을 매매해 온 차트 분석의 원로. 삼각형·헤드앤숄더 같은 고전적 차트 패턴으로 추세를 잡는다. 1980년대 초 시카고 상품거래소 시절부터 이어진 경력으로, 지금은 비트코인과 금 차트에 대한 코멘트가 많다.",
+        "en": "A futures trader since 1975 and an elder of classical charting, riding trends from patterns like triangles and head-and-shoulders. These days he comments most on Bitcoin and gold charts."
+      }
+    },
+    {
+      "id": "tomlee",
+      "name": {
+        "ko": "톰 리",
+        "en": "Tom Lee"
+      },
+      "org": "Fundstrat",
+      "handle": "fundstrat",
+      "style": {
+        "ko": "매크로 전략가",
+        "en": "Macro strategist"
+      },
+      "stance": "bull",
+      "asof": "2026-12-17",
+      "view": {
+        "ko": "11월 20일부터 이어진 매수 실종이 끝나가고 연말 계절성이 살아난다고 봄. AI 하락을 매수 기회로 보고 2027년 말 S&P 500 8,900 전망 유지.",
+        "en": "Sees the buyers’ strike since Nov 20 ending as year-end seasonals kick in; buying the AI dip and keeping his 8,900 end-2027 S&P 500 call."
+      },
+      "long": [
+        "SPX",
+        "NVDA",
+        "ETH"
+      ],
+      "short": [],
+      "cut": [],
+      "holdings": {
+        "ko": "Bitmine(이더리움 보유 기업) 회장",
+        "en": "Chairs Bitmine, an Ethereum treasury company"
+      },
+      "summary": {
+        "ko": "12월 17일 영상에서 11월 20일 이후의 매수 실종이 끝나가고 연말 계절성이 힘을 쓰고 있다며 기술주 선호를 유지했다. 12월 14일 주간 업데이트에서는 AI 하락을 사고 있고 연준 인하를 기다릴 필요가 없다고 했다. 유가 하락과 관세 효과 약화로 물가가 2% 근처로 내려갈 수 있어 연준이 지나치게 매파적이라고 봤다. 2027년 말 S&P 500 목표는 8,900이다.",
+        "en": "In a Dec 17 video he said the buyers’ strike since Nov 20 looks to be ending as seasonals assert themselves, and still favors tech. In his Dec 14 weekly update he said he is buying the AI dip without waiting for Fed cuts, arguing falling oil and fading tariff effects could bring inflation near 2% and that the Fed is too hawkish. His end-2027 S&P 500 target is 8,900."
+      },
+      "sources": [
+        {
+          "t": "Fundstrat · 12/17 영상",
+          "u": "https://fundstratdirect.com/macro-strategy/macro-minute/2026/12/17/video-macro-minute-buyers-strike-ending-just-as-positive-seasonals-assertin/"
+        },
+        {
+          "t": "Benzinga · 12/14 업데이트",
+          "u": "https://www.benzinga.com/markets/market-summary/26/12/64282610/were-buying-this-ai-dip-tom-lee-explains-not-waiting-for-fed-buyer-strike"
+        },
+        {
+          "t": "CNBC · 11/30",
+          "u": "https://www.cnbc.com/2026/11/30/the-sp-500-is-in-a-correction-why-tom-lee-sees-the-index-surging-to-8900.html"
+        }
+      ],
+      "bio": {
+        "ko": "JP모건 수석 주식 전략가 출신으로 2014년 펀드스트랫을 공동 창업했다. 월가의 대표적인 강세론자로, 시장은 걱정의 벽을 타고 오른다는 지론을 편다. 2023·2024년 상승장을 맞혔지만 2022년 목표치는 크게 빗나갔다. 이더리움을 쌓는 상장사 Bitmine의 회장도 맡고 있다.",
+        "en": "Former chief equity strategist at JPMorgan who co-founded Fundstrat in 2014. One of Wall Street's best-known bulls, he argues stocks climb a wall of worry. Called the 2023 and 2024 rallies but badly missed in 2022. Also chairs Bitmine, a listed company that accumulates Ethereum."
+      }
+    },
+    {
+      "id": "oleary",
+      "name": {
+        "ko": "케빈 오리어리",
+        "en": "Kevin O'Leary"
+      },
+      "org": "O'Leary Ventures",
+      "handle": "kevinolearytv",
+      "style": {
+        "ko": "배당·장기 투자",
+        "en": "Dividends, long-term"
+      },
+      "stance": "bull",
+      "asof": "2026-12-18",
+      "view": {
+        "ko": "저비용 인덱스 펀드 장기 보유를 권하고, 전력·천연가스·양자컴퓨팅을 다음 테마로 꼽음. 과도한 AI 규제가 미국의 AI 주도권을 해칠 수 있다고 경고.",
+        "en": "Favors long-term low-cost index funds; names power, natural gas and quantum computing as next themes. Warns heavy AI regulation could cost the US its AI lead."
+      },
+      "long": [
+        "SPX",
+        "QUANTUM",
+        "NATGAS"
+      ],
+      "short": [],
+      "cut": [],
+      "holdings": {
+        "ko": "본인 포트폴리오의 20% 넘게 전력·컴퓨팅 인프라 (본인 발언)",
+        "en": "Over 20% of his portfolio in power and computing infrastructure (his own remarks)"
+      },
+      "summary": {
+        "ko": "12월 18일 X에서 AI가 이미 모든 업종의 생산성을 끌어올리고 있다며, 지나친 규제가 미국의 AI 주도권을 중국에 넘겨줄 수 있다고 경고했다. 같은 날 방송 인터뷰에서는 한두 세대 뒤처진 AI 칩을 중국에 파는 것이 중국을 미국 기술에 묶어 두는 방법이라며 수출을 옹호했다. 앞서 12월 11일에는 서른 살에 10만 달러가 있다면 저비용 인덱스 펀드에 넣겠다고 했고, 12월 16일에는 양자컴퓨팅을 다음 큰 투자 테마로 꼽았다.",
+        "en": "In a Dec 18 X post he said AI is already lifting productivity across every sector and warned that heavy regulation could hand China the AI lead. In a TV clip the same day he defended selling one- or two-generation-old AI chips to China as a way to keep it tied to US tech. Earlier, on Dec 11 he said he'd put $100,000 at age 30 into a low-cost index fund, and on Dec 16 he called quantum computing the next big theme."
+      },
+      "sources": [
+        {
+          "t": "Benzinga · 12/18 X",
+          "u": "https://www.benzinga.com/markets/tech/26/12/64325302/kevin-oleary-warns-excessive-ai-regulation-could-hand-china-an-edge-over-us-defends-sale-of-older-ai-chips-to-beijing-im-afraid-of-america-losing"
+        },
+        {
+          "t": "TheStreet · 12/11 X",
+          "u": "https://www.thestreet.com/investing/kevin-oleary-says-he-could-turn-100k-into-1-million-at-30-by-using-greatest-advantage-you-have"
+        },
+        {
+          "t": "Benzinga · 12/16",
+          "u": "https://www.benzinga.com/markets/tech/26/12/64236704/kevin-oleary-calls-quantum-computing-next-major-investment-horizon-etfs-stocks"
+        }
+      ],
+      "bio": {
+        "ko": "교육용 소프트웨어 회사를 키워 1999년 매텔에 팔며 큰돈을 벌었다. 미국 TV 쇼 '샤크 탱크'의 투자자로 유명하며 '미스터 원더풀'로 불린다. 배당을 중시하고, 한 종목은 포트폴리오의 5%, 한 업종은 20%를 넘기지 않는다는 원칙을 강조한다.",
+        "en": "Made his fortune building an educational software company he sold to Mattel in 1999. Best known as a 'Shark Tank' investor nicknamed 'Mr. Wonderful'. Emphasizes dividends and caps any stock at 5% and any sector at 20% of a portfolio."
+      }
+    },
+    {
+      "id": "raoulpal",
+      "name": {
+        "ko": "라울 팔",
+        "en": "Raoul Pal"
+      },
+      "org": "Real Vision",
+      "handle": "RaoulGMI",
+      "style": {
+        "ko": "매크로·크립토",
+        "en": "Macro & crypto"
+      },
+      "stance": "bull",
+      "asof": "2026-12-08",
+      "view": {
+        "ko": "지금 코인 시장은 공포가 가장 큰 사이클 바닥 구간이라고 봄. 정부가 결국 돈을 풀 수밖에 없어 좋은 자산을 남들이 팔 때 사라고 함.",
+        "en": "Sees crypto at a peak-fear cycle low; argues governments must keep printing, so own the best assets and buy when others sell."
+      },
+      "long": [
+        "BTC",
+        "ETH",
+        "SOL",
+        "SUI"
+      ],
+      "short": [],
+      "cut": [],
+      "holdings": null,
+      "summary": {
+        "ko": "12월 2일 X에서 정부가 위기 때마다 돈을 찍어 내기 때문에 제대로 된 경기침체는 다시 오지 않을 것이라고 했다. 그 대가로 모두가 해마다 약 8%씩 화폐 가치 하락을 떠안는다고 봤다. 12월 6일에는 비트코인이 2017년 추세선보다 크게 아래에 있다며 역대 사이클 바닥이 있던 자리라고 썼고, 12월 8일에는 매매로는 부자가 될 수 없고 최고의 자산을 남들이 팔 때 사야 한다고 했다.",
+        "en": "On Dec 2 he argued on X that there will be no proper recession again because governments print at every crisis, leaving everyone paying about 8% a year in debasement. On Dec 6 he wrote Bitcoin sits far below its 2017 trend line, where past cycle lows formed, and on Dec 8 said trading won't make you rich; owning the best assets and buying when others sell will."
+      },
+      "sources": [
+        {
+          "t": "X · 12/08",
+          "u": "https://x.com/RaoulGMI/status/2130318926173135129"
+        },
+        {
+          "t": "X · 12/06",
+          "u": "https://x.com/RaoulGMI/status/2129673688329158996"
+        },
+        {
+          "t": "X · 12/02",
+          "u": "https://x.com/RaoulGMI/status/2128203884451738052"
+        }
+      ],
+      "bio": {
+        "ko": "골드만삭스에서 유럽 헤지펀드 영업을 이끌다 2004년 GLG의 글로벌 매크로 펀드를 함께 운용했고, 30대에 은퇴했다. 이후 금융 미디어 리얼비전을 세웠다. 유동성과 화폐 가치 하락이 모든 자산을 움직인다는 '에브리싱 코드'론을 펴며 코인 강세론을 이끈다.",
+        "en": "Ran European hedge-fund sales at Goldman Sachs and co-managed GLG's global macro fund before retiring in his 30s. Then founded the financial media company Real Vision. His 'Everything Code' thesis says liquidity and debasement drive all assets, making him a leading crypto bull."
+      }
+    },
+    {
+      "id": "joshbrown",
+      "name": {
+        "ko": "조시 브라운",
+        "en": "Josh Brown"
+      },
+      "org": "Ritholtz Wealth",
+      "handle": "ReformedBroker",
+      "style": {
+        "ko": "주도주 추세 추종",
+        "en": "Leadership & trend"
+      },
+      "stance": "bull",
+      "asof": "2026-12-17",
+      "view": {
+        "ko": "이번 하락은 적극적인 매도세 없는 느슨한 조정이라고 봄. 신고가를 쓰는 주도주 중 성장성과 방어력을 함께 갖춘 종목을 고름.",
+        "en": "Calls the pullback lazy, without committed sellers; picks leaders near highs that combine growth with defensiveness."
+      },
+      "long": [
+        "WELL",
+        "ICE",
+        "CME",
+        "NDAQ",
+        "SPOT"
+      ],
+      "short": [],
+      "cut": [],
+      "holdings": null,
+      "summary": {
+        "ko": "매주 '시장 최고의 종목' 목록을 갱신하며, 12월 14일 기준 146개 종목이 올라 있다. 12월 17일에는 고령자 주거 리츠 웰타워를 성장성과 방어력을 다 갖춘 종목으로 꼽았다. 12월 14일에는 변동성이 커질 때 수혜를 보는 ICE·CME 같은 거래소 주식의 반등을, 12월 7일에는 스포티파이와 라이브네이션을 다뤘다.",
+        "en": "Keeps a weekly 'Best Stocks in the Market' list, 146 names as of Dec 14. On Dec 17 he picked senior-housing REIT Welltower for its mix of secular growth and defensiveness. On Dec 14 he covered the rebound in exchanges ICE and CME as volatility rises, and on Dec 7 Spotify and Live Nation."
+      },
+      "sources": [
+        {
+          "t": "CNBC · 12/17",
+          "u": "https://www.cnbc.com/2026/12/17/josh-brown-says-this-best-stock-is-the-perfect-combination-of-secular-growth-and-defensiveness.html"
+        },
+        {
+          "t": "CNBC · 12/14",
+          "u": "https://www.cnbc.com/2026/12/14/josh-brown-best-stocks-ice-cme-group.html"
+        },
+        {
+          "t": "CNBC · 12/07",
+          "u": "https://www.cnbc.com/video/2026/12/07/josh-browns-best-stocks-in-the-market-spotify-and-live-nation.html"
+        }
+      ],
+      "bio": {
+        "ko": "증권사 브로커 시절의 관행을 고발한 블로그 '리폼드 브로커'로 이름을 알렸다. 2013년 배리 리톨츠와 리톨츠 웰스 매니지먼트를 세워 CEO를 맡고 있다. CNBC 고정 출연자이자 X에서 가장 활발한 월가 인물 중 한 명이다.",
+        "en": "Made his name with 'The Reformed Broker' blog, which exposed brokerage-industry practices. Co-founded Ritholtz Wealth Management with Barry Ritholtz in 2013 and serves as CEO. A CNBC regular and one of Wall Street's most active voices on X."
+      }
+    },
+    {
+      "id": "gross",
+      "name": {
+        "ko": "빌 그로스",
+        "en": "Bill Gross"
+      },
+      "org": "Private investor",
+      "handle": "real_bill_gross",
+      "style": {
+        "ko": "채권 왕",
+        "en": "Bond King"
+      },
+      "stance": "bear",
+      "asof": "2026-12-02",
+      "view": {
+        "ko": "빚이 너무 많아 장기 채권은 금리 5%로도 위험을 보상받지 못한다고 봄. 1년 만기 국채만 예외로 두고, 빚을 많이 지는 기술주도 경계.",
+        "en": "Says debt is too high for long bonds to be worth it even above 5%; only one-year T-bills are the exception, and he is wary of debt-heavy tech."
+      },
+      "long": [
+        "T-BILL"
+      ],
+      "short": [],
+      "cut": [],
+      "holdings": null,
+      "summary": {
+        "ko": "10월에 채권은 1년 만기 국채를 빼고 거의 다 피하라고 했다. 미국의 정부·주택·회사채 부채가 84조 달러에 달해 금융 시스템에 빚은 너무 많고 보호 장치는 너무 적다는 이유다. 빚을 내는 기술 기업 주식도 조심하라고 했다. 12월 2일 X에는 버핏 별세 뒤 핌코가 버핏과 멍거에게 초기 대출을 내준 일화를 올렸다.",
+        "en": "In October he told investors to avoid nearly all bonds except one-year T-bills, citing $84 trillion of US government, mortgage and corporate debt and too little protection in the system. He is also cautious on tech companies borrowing heavily. On Dec 2 he posted on X how PIMCO made an early loan to Buffett and Munger."
+      },
+      "sources": [
+        {
+          "t": "The Wealth Advisor · 10/16",
+          "u": "https://www.thewealthadvisor.com/article/bill-gross-says-dont-own-bonds-even-pimco-isnt-following-his-advice"
+        },
+        {
+          "t": "The Wealth Advisor · 12/02 X",
+          "u": "https://www.thewealthadvisor.com/article/bill-gross-recalls-how-pimco-helped-finance-warren-buffetts-insurance-empire"
+        },
+        {
+          "t": "Bill Gross X",
+          "u": "https://x.com/real_bill_gross"
+        }
+      ],
+      "bio": {
+        "ko": "1971년 핌코를 공동 창업해 세계 최대 채권 펀드를 키운 '채권 왕'. 토탈리턴펀드를 2,700억 달러 규모로 키웠고 2019년 은퇴했다. 지금은 개인 투자자로 X와 월간 투자 전망을 통해 금리·채권·배당주 의견을 낸다.",
+        "en": "The 'Bond King' who co-founded PIMCO in 1971 and grew its Total Return Fund to $270 billion. Retired in 2019. Now a private investor who shares views on rates, bonds and dividend stocks on X and in his investment outlooks."
+      }
+    },
+    {
+      "id": "minervini",
+      "name": {
+        "ko": "마크 미너비니",
+        "en": "Mark Minervini"
+      },
+      "org": "Minervini Private Access",
+      "handle": "markminervini",
+      "style": {
+        "ko": "성장주 모멘텀",
+        "en": "Growth momentum"
+      },
+      "stance": "neutral",
+      "asof": "2026-12-15",
+      "view": {
+        "ko": "돌파 종목이 힘을 못 받는다며 신중. 주식 비중을 약 25%로 가볍게 유지.",
+        "en": "Cautious as breakouts lack follow-through; keeps exposure light at about 25%."
+      },
+      "long": [
+        "TGTX",
+        "NATL",
+        "ABNB"
+      ],
+      "short": [],
+      "holdings": {
+        "ko": "고객에게 주식 비중 약 25% 권고 (12/10 X)",
+        "en": "Advised clients to keep exposure near 25% (Dec 10 X)"
+      },
+      "summary": {
+        "ko": "12월 8일 X에서 최근 돌파 종목들이 탄력을 못 받고 매도 물량도 다시 나온다며 공격적으로 나설 때가 아니라고 했다. 12월 10일에는 반등 때 강한 종목을 조금 샀다며 고객에게 주식 비중을 25% 안팎으로 유지하라고 했고, TGTX·NATL·ABNB는 수익 중이라고 밝혔다. 12월 11일에는 조정 중에 AAII 설문이 오히려 낙관 쪽으로 기운다며 공포로 보이지 않는다고 했다. 12월 15일에는 지금 강세장이 1900년 이후 다섯 번째로 길다며 엇갈린 신호가 있다고 짚었다.",
+        "en": "On Dec 8 he posted on X that recent breakouts lacked traction and selling had returned, so it was no time to get aggressive. On Dec 10 he said he had added light exposure in stronger names, advised clients to stay near 25% invested, and noted TGTX, NATL and ABNB were profitable. On Dec 11 he said the AAII survey turning more bullish during a correction didn't look like fear, and on Dec 15 noted the current bull is already the fifth-longest since 1900, with mixed signals."
+      },
+      "sources": [
+        {
+          "t": "X · 12/15",
+          "u": "https://x.com/markminervini/status/2132942224669433983"
+        },
+        {
+          "t": "X · 12/11",
+          "u": "https://x.com/markminervini/status/2131476980071866433"
+        },
+        {
+          "t": "X · 12/10",
+          "u": "https://x.com/markminervini/status/2131199825546809782"
+        }
+      ],
+      "bio": {
+        "ko": "오닐 계열 성장주 모멘텀 트레이딩의 대표 주자. 1997년 미국 투자 챔피언십에서 연 155% 수익으로 우승했다. 실적이 좋아지는 주도주를 변동성 수축 패턴(VCP) 돌파 지점에서 사는 'SEPA' 전략을 만들었고, 『초수익 성장주 투자』를 썼다.",
+        "en": "A leading O'Neil-school growth momentum trader who won the 1997 US Investing Championship with a 155% return. Created the SEPA method of buying leaders with improving earnings as they break out of volatility contraction patterns (VCP)."
+      },
+      "cut": []
+    },
+    {
+      "id": "qullamaggie",
+      "name": {
+        "ko": "크리스찬 쿨라매기",
+        "en": "Kristjan Kullamägi"
+      },
+      "org": "Qullamaggie",
+      "handle": "Qullamaggie",
+      "style": {
+        "ko": "모멘텀 스윙",
+        "en": "Momentum swing"
+      },
+      "stance": "none",
+      "asof": null,
+      "view": null,
+      "long": [],
+      "short": [],
+      "holdings": null,
+      "summary": null,
+      "sources": [],
+      "bio": {
+        "ko": "스웨덴 출신 개인 트레이더. 작은 계좌를 수천억 원대로 키운 것으로 알려졌다. 강한 상승 후 횡보하다 다시 튀는 '브레이크아웃'과, 실적·뉴스로 갑자기 뜨는 '에피소딕 피벗' 매매를 방송과 블로그로 공개해 팬층이 두텁다.",
+        "en": "Swedish trader reported to have grown a small account into nine figures. Known for openly teaching breakout setups and 'episodic pivots' (sudden news- or earnings-driven moves) on streams and his blog."
+      }
+    },
+    {
+      "id": "kell",
+      "name": {
+        "ko": "올리버 켈",
+        "en": "Oliver Kell"
+      },
+      "org": {
+        "ko": "US 투자 챔피언십 우승자",
+        "en": "US Investing Champion"
+      },
+      "handle": "1charts6",
+      "style": {
+        "ko": "성장주 스윙",
+        "en": "Growth swing"
+      },
+      "stance": "none",
+      "asof": null,
+      "view": null,
+      "long": [],
+      "short": [],
+      "holdings": null,
+      "summary": null,
+      "sources": [],
+      "bio": {
+        "ko": "2020년 미국 투자 챔피언십 우승자로, 그해 941% 수익을 냈다. 오닐·미너비니 계열의 성장주 사이클을 가격 행동 중심으로 해석하는 'Cycle of Price Action' 개념을 강의한다.",
+        "en": "Winner of the 2020 US Investing Championship with a 941% return. Teaches his 'Cycle of Price Action' framework for timing growth stocks in the O'Neil–Minervini tradition."
+      }
+    },
+    {
+      "id": "zanger",
+      "name": {
+        "ko": "댄 지앙",
+        "en": "Dan Zanger"
+      },
+      "org": "ChartPattern.com",
+      "handle": "DanZanger",
+      "style": {
+        "ko": "차트 패턴",
+        "en": "Chart patterns"
+      },
+      "stance": "none",
+      "asof": null,
+      "view": null,
+      "long": [],
+      "short": [],
+      "holdings": null,
+      "summary": null,
+      "sources": [],
+      "bio": {
+        "ko": "닷컴 버블 때 약 1만 달러로 1,800만 달러 이상을 만들었다고 알려진 차트 패턴 트레이더. 컵앤핸들, 깃발 패턴 같은 돌파 매매에 집중하고, 뉴스레터 'ChartPattern'을 운영한다.",
+        "en": "Chart-pattern trader reported to have turned about $10K into more than $18M during the dot-com boom. Focuses on breakouts from cup-and-handle and flag patterns; runs the ChartPattern newsletter."
+      }
+    },
+    {
+      "id": "spier",
+      "name": {
+        "ko": "가이 스파이어",
+        "en": "Guy Spier"
+      },
+      "org": "Aquamarine",
+      "handle": "GSpier",
+      "style": {
+        "ko": "가치투자",
+        "en": "Value"
+      },
+      "stance": "none",
+      "asof": null,
+      "view": null,
+      "long": [],
+      "short": [],
+      "holdings": null,
+      "summary": null,
+      "sources": [],
+      "bio": {
+        "ko": "아쿠아마린 펀드를 운영하는 가치투자자. 2008년 파브라이와 함께 65만 달러에 버핏과의 점심을 낙찰받은 일로 유명하다. 저서 『The Education of a Value Investor』에서 버핏식 투자와 투자 심리를 다뤘다.",
+        "en": "Value investor who runs Aquamarine Fund. Famous for winning a 2008 charity lunch with Buffett alongside Pabrai for $650K. Wrote The Education of a Value Investor."
+      }
     }
-   ],
-   "note": {
-    "ko": "AI 반도체 하드웨어와 에너지 쪽으로 옮겨 가고, 대형 플랫폼 기업 비중은 줄였다.",
-    "en": "Rotated toward AI chip hardware and energy while cutting mega-cap platforms."
-   },
-   "sources": [
+  ],
+  "institutions": [
     {
-     "t": "Financial Tech Wiz",
-     "u": "https://www.financialtechwiz.com/investors/ray-dalio-bridgewater/"
+      "id": "berkshire",
+      "name": {
+        "ko": "버크셔 해서웨이",
+        "en": "Berkshire Hathaway"
+      },
+      "who": {
+        "ko": "그렉 에이블 CEO",
+        "en": "CEO Greg Abel"
+      },
+      "filed": "2026-11-16",
+      "value": "$304.2B",
+      "count": 30,
+      "top": [
+        [
+          "AAPL",
+          25.0
+        ],
+        [
+          "AXP",
+          15.2
+        ],
+        [
+          "KO",
+          11.3
+        ],
+        [
+          "GOOGL",
+          8.9
+        ]
+      ],
+      "adds": [
+        {
+          "ko": "BSP 신규",
+          "en": "BSP new"
+        },
+        "LEN +99%",
+        "DAL +12%"
+      ],
+      "cuts": [
+        "COF −62%",
+        "BAC",
+        "KR −10%"
+      ],
+      "note": {
+        "ko": "상위 5개 종목은 그대로 뒀다. 13F에는 안 나오지만 같은 분기에 자사주를 사상 최대인 96억 달러어치 샀다.",
+        "en": "Left its five largest holdings alone; outside the 13F it bought back a record $9.6B of its own stock."
+      },
+      "sources": [
+        {
+          "t": "Acquirer's Multiple",
+          "u": "https://acquirersmultiple.com/2026/05/greg-abels-berkshire-hathaway-portfolio-biggest-buys-sells-and-top-holdings-revealed/"
+        },
+        {
+          "t": "Benzinga",
+          "u": "https://www.benzinga.com/node/63324690"
+        }
+      ]
     },
     {
-     "t": "RootData/Bloomberg",
-     "u": "https://www.rootdata.com/news/832886"
+      "id": "bridgewater",
+      "name": {
+        "ko": "브리지워터",
+        "en": "Bridgewater Associates"
+      },
+      "who": {
+        "ko": "매크로 헤지펀드",
+        "en": "Macro hedge fund"
+      },
+      "filed": "2026-11-16",
+      "value": "$23.0B",
+      "count": 974,
+      "top": [
+        [
+          "SPY",
+          11.3
+        ],
+        [
+          "IVV",
+          5.0
+        ],
+        [
+          "NVDA",
+          2.7
+        ],
+        [
+          "AVGO",
+          2.0
+        ],
+        [
+          "LRCX",
+          1.5
+        ]
+      ],
+      "adds": [
+        "QCOM",
+        "MU",
+        "APP",
+        "SNDK"
+      ],
+      "cuts": [
+        "NVDA −30%",
+        "GOOGL",
+        "AMZN",
+        {
+          "ko": "UNP 전량 매도",
+          "en": "UNP exit"
+        }
+      ],
+      "note": {
+        "ko": "AI 반도체 하드웨어와 에너지 쪽으로 옮겨 가고, 대형 플랫폼 기업 비중은 줄였다.",
+        "en": "Rotated toward AI chip hardware and energy while cutting mega-cap platforms."
+      },
+      "sources": [
+        {
+          "t": "Financial Tech Wiz",
+          "u": "https://www.financialtechwiz.com/investors/ray-dalio-bridgewater/"
+        },
+        {
+          "t": "RootData/Bloomberg",
+          "u": "https://www.rootdata.com/news/832886"
+        }
+      ]
+    },
+    {
+      "id": "appaloosa",
+      "name": {
+        "ko": "아팔루사 (데이비드 테퍼)",
+        "en": "Appaloosa (David Tepper)"
+      },
+      "who": {
+        "ko": "데이비드 테퍼",
+        "en": "David Tepper"
+      },
+      "filed": "2026-11-16",
+      "value": "$7.56B",
+      "count": 24,
+      "top": [
+        [
+          "MU",
+          17.6
+        ],
+        [
+          "AMZN",
+          14.7
+        ],
+        [
+          "TSM",
+          9.5
+        ],
+        [
+          "SPCX",
+          7.4
+        ]
+      ],
+      "adds": [
+        "MU +28%",
+        "SPCX +1,626%",
+        {
+          "ko": "ORCL 신규",
+          "en": "ORCL new"
+        },
+        {
+          "ko": "AMAT 신규",
+          "en": "AMAT new"
+        }
+      ],
+      "cuts": [
+        {
+          "ko": "AMD 전량 매도",
+          "en": "AMD exit"
+        },
+        {
+          "ko": "AVGO 전량 매도",
+          "en": "AVGO exit"
+        },
+        {
+          "ko": "QCOM 전량 매도",
+          "en": "QCOM exit"
+        },
+        "AMZN −10%"
+      ],
+      "note": {
+        "ko": "보유 종목을 1년 사이 45개에서 24개로 줄이며 AI 하드웨어에 집중했다.",
+        "en": "Concentrated into AI hardware, cutting positions from 45 to 24 in a year."
+      },
+      "sources": [
+        {
+          "t": "Financial Tech Wiz",
+          "u": "https://www.financialtechwiz.com/investors/david-tepper-appaloosa/"
+        },
+        {
+          "t": "aktiencheck",
+          "u": "https://aktiencheck.de/depot/david-tepper"
+        }
+      ]
+    },
+    {
+      "id": "duquesne",
+      "name": {
+        "ko": "듀케인 (드러켄밀러)",
+        "en": "Duquesne (Druckenmiller)"
+      },
+      "who": {
+        "ko": "스탠리 드러켄밀러 패밀리오피스",
+        "en": "Stanley Druckenmiller family office"
+      },
+      "filed": "2026-11-16",
+      "value": "$4.47B",
+      "count": 65,
+      "top": [
+        [
+          "NTRA",
+          31.5
+        ],
+        [
+          "STX",
+          7.6
+        ],
+        [
+          "AMZN",
+          4.6
+        ]
+      ],
+      "adds": [
+        {
+          "ko": "STX +180% (+콜옵션)",
+          "en": "STX +180% (+calls)"
+        },
+        "NEM",
+        "GOLD",
+        "AEM",
+        "WDC",
+        "APP"
+      ],
+      "cuts": [
+        {
+          "ko": "GOOGL 전량 매도",
+          "en": "GOOGL exit"
+        },
+        {
+          "ko": "UAL 전량 매도",
+          "en": "UAL exit"
+        },
+        {
+          "ko": "SNDK 전량 매도",
+          "en": "SNDK exit"
+        }
+      ],
+      "note": {
+        "ko": "48개를 전량 정리하고 18개를 새로 담았다. 금광주(Newmont·Barrick·Agnico)를 신규 편입한 게 눈에 띈다. 비중은 옵션을 뺀 주식 기준이다.",
+        "en": "Exited 48 names and opened 18, notably gold miners (Newmont, Barrick, Agnico). Weights exclude options."
+      },
+      "sources": [
+        {
+          "t": "StockHub",
+          "u": "https://stockhub.kr/en/insights/duquesne-13f-2026-q3"
+        },
+        {
+          "t": "aktiencheck",
+          "u": "https://aktiencheck.de/depot/stanley-druckenmiller"
+        }
+      ]
+    },
+    {
+      "id": "renaissance",
+      "name": {
+        "ko": "르네상스 테크놀로지",
+        "en": "Renaissance Technologies"
+      },
+      "who": {
+        "ko": "퀀트 헤지펀드",
+        "en": "Quant hedge fund"
+      },
+      "filed": "2026-11-12",
+      "value": "$73.4B",
+      "count": 3151,
+      "top": [
+        [
+          "MU",
+          2.2
+        ],
+        [
+          "AMD",
+          1.6
+        ],
+        [
+          "UTHR",
+          1.2
+        ],
+        [
+          "INTC",
+          1.1
+        ],
+        [
+          "GOOGL",
+          1.1
+        ]
+      ],
+      "adds": [
+        "MU +619%",
+        "AMD +140%",
+        {
+          "ko": "SPCX 신규",
+          "en": "SPCX new"
+        },
+        "SNDK"
+      ],
+      "cuts": [
+        "NVDA −99.7%",
+        {
+          "ko": "SPY 전량 매도",
+          "en": "SPY exit"
+        },
+        {
+          "ko": "BX 전량 매도",
+          "en": "BX exit"
+        }
+      ],
+      "note": {
+        "ko": "Nvidia를 사실상 모두 팔고 Micron을 1위로 올렸다. 회전율이 높은 퀀트라 장기 견해로 해석하면 안 된다.",
+        "en": "Sold nearly all its Nvidia and made Micron the top holding; a high-turnover quant book, not a long-term view."
+      },
+      "sources": [
+        {
+          "t": "Financial Tech Wiz",
+          "u": "https://www.financialtechwiz.com/investors/renaissance-technologies/13f/2026-q3/"
+        },
+        {
+          "t": "StockHub",
+          "u": "https://stockhub.kr/en/insights/renaissance-13f-2026-q3"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "appaloosa",
-   "name": {
-    "ko": "아팔루사 (데이비드 테퍼)",
-    "en": "Appaloosa (David Tepper)"
-   },
-   "who": {
-    "ko": "데이비드 테퍼",
-    "en": "David Tepper"
-   },
-   "filed": "2026-11-16",
-   "value": "$7.56B",
-   "count": 24,
-   "top": [
-    [
-     "MU",
-     17.6
-    ],
-    [
-     "AMZN",
-     14.7
-    ],
-    [
-     "TSM",
-     9.5
-    ],
-    [
-     "SPCX",
-     7.4
-    ]
-   ],
-   "adds": [
-    "MU +28%",
-    "SPCX +1,626%",
+  ],
+  "banks": [
     {
-     "ko": "ORCL 신규",
-     "en": "ORCL new"
+      "n": "Deutsche Bank",
+      "t": 9000,
+      "u": "https://www.zawya.com/en/insights/after-ai-shakeout-wall-street-remains-worryingly-bullish-for-2027-mike-dolan-2679898"
     },
     {
-     "ko": "AMAT 신규",
-     "en": "AMAT new"
+      "n": "UBS Global Research",
+      "t": 8900,
+      "u": "https://beinsure.com/news/sp500-rebounds-as-wall-street-banks-forecast-gains/"
+    },
+    {
+      "n": "Goldman Sachs",
+      "t": 8700,
+      "u": "https://beinsure.com/news/sp500-rebounds-as-wall-street-banks-forecast-gains/"
+    },
+    {
+      "n": "Morgan Stanley",
+      "t": 8700,
+      "u": "https://beinsure.com/news/sp500-rebounds-as-wall-street-banks-forecast-gains/"
+    },
+    {
+      "n": "Barclays",
+      "t": 8700,
+      "u": "https://www.zawya.com/en/insights/after-ai-shakeout-wall-street-remains-worryingly-bullish-for-2027-mike-dolan-2679898"
+    },
+    {
+      "n": "Société Générale",
+      "t": 8500,
+      "u": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/01/major-brokerages-see-sp-500-index-extending-gains-in-2027/"
+    },
+    {
+      "n": "Seaport Research",
+      "t": 8400,
+      "u": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/01/major-brokerages-see-sp-500-index-extending-gains-in-2027/"
+    },
+    {
+      "n": "Citi",
+      "t": 8300,
+      "u": "https://fourweekmba.com/ai-wall-streets-2027-sp-500-targets-run-from-7800-to-9000/"
+    },
+    {
+      "n": "Jefferies",
+      "t": 8200,
+      "p": 9000,
+      "d": "12/14",
+      "u": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/15/jp-morgan-jefferies-lower-sp-500-targets-as-market-rally-loses-steam/"
+    },
+    {
+      "n": "UBS Global Wealth Mgmt",
+      "t": 8200,
+      "u": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/01/major-brokerages-see-sp-500-index-extending-gains-in-2027/"
+    },
+    {
+      "n": "Wells Fargo",
+      "t": 8200,
+      "u": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/01/major-brokerages-see-sp-500-index-extending-gains-in-2027/"
+    },
+    {
+      "n": "Bank of America",
+      "t": 7800,
+      "u": "https://fourweekmba.com/ai-wall-streets-2027-sp-500-targets-run-from-7800-to-9000/"
+    },
+    {
+      "n": "JPMorgan",
+      "t": 7700,
+      "p": 8200,
+      "d": "12/15",
+      "u": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/15/jp-morgan-jefferies-lower-sp-500-targets-as-market-rally-loses-steam/"
+    },
+    {
+      "n": "Stifel",
+      "t": 7000,
+      "u": "https://www.fa-mag.com/news/jpmorgan-slashes-2027-s-p-500-target-to-7-700-on-ai-risks-89599.html"
     }
-   ],
-   "cuts": [
+  ],
+  "tickers": [
     {
-     "ko": "AMD 전량 매도",
-     "en": "AMD exit"
+      "t": "NVDA",
+      "n": "Nvidia",
+      "buy": [
+        "Tom Lee",
+        "Burry (calls)"
+      ],
+      "cut": [
+        "ARK",
+        "Renaissance −99.7%",
+        "Bridgewater −30%",
+        "Gerstner"
+      ],
+      "short": []
     },
     {
-     "ko": "AVGO 전량 매도",
-     "en": "AVGO exit"
+      "t": "MU",
+      "n": "Micron",
+      "buy": [
+        "Appaloosa #1",
+        "Renaissance #1",
+        "Bridgewater"
+      ],
+      "cut": [],
+      "short": []
     },
     {
-     "ko": "QCOM 전량 매도",
-     "en": "QCOM exit"
-    },
-    "AMZN −10%"
-   ],
-   "note": {
-    "ko": "보유 종목을 1년 사이 45개에서 24개로 줄이며 AI 하드웨어에 집중했다.",
-    "en": "Concentrated into AI hardware, cutting positions from 45 to 24 in a year."
-   },
-   "sources": [
-    {
-     "t": "Financial Tech Wiz",
-     "u": "https://www.financialtechwiz.com/investors/david-tepper-appaloosa/"
+      "t": "SPCX",
+      "n": "SpaceX",
+      "buy": [
+        "ARK",
+        "Appaloosa +1,626%",
+        "Renaissance"
+      ],
+      "cut": [],
+      "short": [
+        "Chanos"
+      ]
     },
     {
-     "t": "aktiencheck",
-     "u": "https://aktiencheck.de/depot/david-tepper"
+      "t": "AMD",
+      "n": "AMD",
+      "buy": [
+        "ARK",
+        "Renaissance +140%"
+      ],
+      "cut": [
+        "Appaloosa"
+      ],
+      "short": []
+    },
+    {
+      "t": "BTC",
+      "n": "Bitcoin",
+      "buy": [
+        "ARK (COIN·CRCL)",
+        "Raoul Pal"
+      ],
+      "cut": [],
+      "short": [
+        "Chamath",
+        "Brandt"
+      ]
+    },
+    {
+      "t": "GOLD",
+      "n": {
+        "ko": "금 · 금광주",
+        "en": "Gold & miners"
+      },
+      "buy": [
+        "Duquesne",
+        "Brandt",
+        "Dalio"
+      ],
+      "cut": [],
+      "short": []
+    },
+    {
+      "t": "GOOGL",
+      "n": "Alphabet",
+      "buy": [
+        "Berkshire #4"
+      ],
+      "cut": [
+        "Bridgewater",
+        "Duquesne"
+      ],
+      "short": []
+    },
+    {
+      "t": "PLTR",
+      "n": "Palantir",
+      "buy": [],
+      "cut": [
+        "ARK"
+      ],
+      "short": [
+        "Burry"
+      ]
+    },
+    {
+      "t": "META",
+      "n": "Meta",
+      "buy": [],
+      "cut": [
+        "ARK",
+        "Gerstner",
+        "Ackman"
+      ],
+      "short": []
+    },
+    {
+      "t": "PE",
+      "n": {
+        "ko": "상장 사모펀드 운용사",
+        "en": "Listed private equity"
+      },
+      "buy": [],
+      "cut": [
+        "Renaissance (BX)"
+      ],
+      "short": [
+        "Chanos"
+      ]
+    },
+    {
+      "t": "FNMA",
+      "n": "Fannie Mae",
+      "buy": [
+        "Ackman",
+        "Burry"
+      ],
+      "cut": [],
+      "short": []
     }
-   ]
-  },
-  {
-   "id": "duquesne",
-   "name": {
-    "ko": "듀케인 (드러켄밀러)",
-    "en": "Duquesne (Druckenmiller)"
-   },
-   "who": {
-    "ko": "스탠리 드러켄밀러 패밀리오피스",
-    "en": "Stanley Druckenmiller family office"
-   },
-   "filed": "2026-11-16",
-   "value": "$4.47B",
-   "count": 65,
-   "top": [
-    [
-     "NTRA",
-     31.5
-    ],
-    [
-     "STX",
-     7.6
-    ],
-    [
-     "AMZN",
-     4.6
-    ]
-   ],
-   "adds": [
+  ],
+  "feed": [
     {
-     "ko": "STX +180% (+콜옵션)",
-     "en": "STX +180% (+calls)"
-    },
-    "NEM",
-    "GOLD",
-    "AEM",
-    "WDC",
-    "APP"
-   ],
-   "cuts": [
-    {
-     "ko": "GOOGL 전량 매도",
-     "en": "GOOGL exit"
+      "d": "2026-12-18",
+      "w": "Chamath Palihapitiya",
+      "k": "x",
+      "x": {
+        "ko": "자신의 회사 8090이 SpaceX AI 부문에 처음으로 수백만 달러대 구매 주문을 냈다고 X에 밝혔다.",
+        "en": "Said on X his company 8090 placed its first seven-figure order with SpaceX's AI unit."
+      },
+      "u": "https://www.benzinga.com/markets/prediction-markets/26/12/64334589/chamath-spacexai-seven-figure-order"
     },
     {
-     "ko": "UAL 전량 매도",
-     "en": "UAL exit"
+      "d": "2026-12-18",
+      "w": "Kevin O'Leary",
+      "k": "x",
+      "x": {
+        "ko": "과도한 AI 규제가 미국의 AI 주도권을 잃게 할 수 있다고 X에서 경고했다. 구형 AI 칩의 중국 판매는 옹호했다.",
+        "en": "Warned on X that heavy AI regulation could cost the US its AI lead; defended selling older AI chips to China."
+      },
+      "u": "https://www.benzinga.com/markets/tech/26/12/64325302/kevin-oleary-warns-excessive-ai-regulation-could-hand-china-an-edge-over-us-defends-sale-of-older-ai-chips-to-beijing-im-afraid-of-america-losing"
     },
     {
-     "ko": "SNDK 전량 매도",
-     "en": "SNDK exit"
+      "d": "2026-12-17",
+      "w": "Bill Ackman",
+      "k": "x",
+      "x": {
+        "ko": "올해 패니메이·프레디맥을 1,800만 주 더 사 2억 주 넘게 보유 중이라고 X에 밝혔다. 내년 초 정부 조치를 기대했다.",
+        "en": "Said on X he added 18M Fannie/Freddie shares this year, now holding 200M+, and expects government action early next year."
+      },
+      "u": "https://247wallst.com/investing/2026/12/18/bill-ackman-kept-buying-fannie-mae-and-freddie-mac-stock-as-they-fell-67/"
+    },
+    {
+      "d": "2026-12-17",
+      "w": "Josh Brown",
+      "k": "talk",
+      "x": {
+        "ko": "웰타워를 성장성과 방어력을 다 갖춘 종목으로 꼽았다.",
+        "en": "Picked Welltower as a mix of secular growth and defensiveness."
+      },
+      "u": "https://www.cnbc.com/2026/12/17/josh-brown-says-this-best-stock-is-the-perfect-combination-of-secular-growth-and-defensiveness.html"
+    },
+    {
+      "d": "2026-12-17",
+      "w": "Chamath Palihapitiya",
+      "k": "x",
+      "x": {
+        "ko": "AI 붐이 꺾이면 미국 경기침체로 번질 수 있다고 X에 썼다. 다만 Nvidia 수요는 아직 탄탄하다고 봤다.",
+        "en": "Posted on X that an AI unwind could tip the US into recession, while calling Nvidia demand still firm."
+      },
+      "u": "https://stocktwits.com/news-articles/markets/equity/chamath-palihapitiya-ai-downward-spiral-risks-recession-nvidia-chip-demand-defies-dot-com-fears/cNddaWbRaPJ"
+    },
+    {
+      "d": "2026-12-17",
+      "w": "Tom Lee",
+      "k": "talk",
+      "x": {
+        "ko": "11월 20일 이후 매수 실종이 끝나가고 연말 계절성이 살아난다며 기술주 선호를 유지했다.",
+        "en": "Said the buyers’ strike since Nov 20 is ending as seasonals kick in; still favors tech."
+      },
+      "u": "https://fundstratdirect.com/macro-strategy/macro-minute/2026/12/17/video-macro-minute-buyers-strike-ending-just-as-positive-seasonals-assertin/"
+    },
+    {
+      "d": "2026-12-17",
+      "w": "Cathie Wood",
+      "k": "trade",
+      "x": {
+        "ko": "ARKK로 Archer Aviation 약 90만 주(약 250만 달러)를 샀다. 올해 64% 하락한 종목이다.",
+        "en": "ARKK bought about 902K Archer Aviation shares (~$2.5M), a stock down 64% this year."
+      },
+      "u": "https://247wallst.com/investing/2026/12/18/cathie-wood-bought-2-5-million-of-archer-aviation-with-the-stock-down-64-this-year-heres-what-it-means-for-a-62-year-old-with-150000-in-archer"
+    },
+    {
+      "d": "2026-12-16",
+      "w": "Kevin O'Leary",
+      "k": "talk",
+      "x": {
+        "ko": "양자컴퓨팅 주가가 떨어졌어도 다음 큰 투자 테마라고 했다.",
+        "en": "Called quantum computing the next big theme despite the sell-off."
+      },
+      "u": "https://www.benzinga.com/markets/tech/26/12/64236704/kevin-oleary-calls-quantum-computing-next-major-investment-horizon-etfs-stocks"
+    },
+    {
+      "d": "2026-12-16",
+      "w": "Michael Burry",
+      "k": "trade",
+      "x": {
+        "ko": "남은 Nvidia 풋을 정리하고 장기 콜을 샀다. Booking·Deckers·Birkenstock과 패니메이·프레디맥도 늘렸다.",
+        "en": "Closed remaining Nvidia puts and bought long-dated calls; added Booking, Deckers, Birkenstock, Fannie and Freddie."
+      },
+      "u": "https://invezz.com/news/2026/12/16/michael-burry-exits-nvidia-puts-buys-long-dated-calls-and-consumer-stocks/"
+    },
+    {
+      "d": "2026-12-16",
+      "w": "Bill Ackman",
+      "k": "talk",
+      "x": {
+        "ko": "자신이 아는 종목들이 '어처구니없이 싸다'고 했다.",
+        "en": "Said the stocks he knows are 'stupid cheap'."
+      },
+      "u": "https://journalarta.com/en/2026/12/18/bill-ackman-calls-stocks-he-knows-stupid-cheap-as-ai-doubts-weigh-on-markets/"
+    },
+    {
+      "d": "2026-12-16",
+      "w": "Cathie Wood",
+      "k": "trade",
+      "x": {
+        "ko": "Absci를 이틀째 사고 Nvidia·Meta·Amazon·Palantir·Shopify를 조금씩 줄였다.",
+        "en": "Bought Absci for a second day; trimmed Nvidia, Meta, Amazon, Palantir and Shopify."
+      },
+      "u": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-absi-stock-for-a-second-day-offloads-nvda-amzn-meta-pltr-shop/cNdcRjmRacO"
+    },
+    {
+      "d": "2026-12-16",
+      "w": "Tom Lee",
+      "k": "x",
+      "x": {
+        "ko": "투자 심리 지표가 바닥권에 머문 것은 1년 뒤 주가에 좋은 신호라는 연구를 X에 공유했다.",
+        "en": "Shared research on X that deeply negative sentiment readings have been a good sign for one-year returns."
+      },
+      "u": "https://x.com/fundstrat/status/2133311799256633378"
+    },
+    {
+      "d": "2026-12-15",
+      "w": "JPMorgan · Jefferies",
+      "k": "research",
+      "x": {
+        "ko": "JPMorgan이 2027년 말 S&P 500 목표를 8,200에서 7,700으로 내려 월가 최저가 됐다. Jefferies도 9,000에서 8,200으로 낮췄다. 연준 긴축과 AI 투자 리스크가 이유다.",
+        "en": "JPMorgan cut its end-2027 S&P 500 target to a Street-low 7,700 from 8,200 and Jefferies to 8,200 from 9,000, citing Fed tightening and AI funding risk."
+      },
+      "u": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/15/jp-morgan-jefferies-lower-sp-500-targets-as-market-rally-loses-steam/"
+    },
+    {
+      "d": "2026-12-15",
+      "w": "Chamath Palihapitiya",
+      "k": "talk",
+      "x": {
+        "ko": "추가 금리 인상 시 AI 기업 차입 비용이 11~15%까지 오를 수 있다고 경고했다.",
+        "en": "Warned AI companies' borrowing costs could hit 11–15% if the Fed hikes further."
+      },
+      "u": "https://journalarta.com/en/2026/12/15/chamath-palihapitiya-ai-borrowing-costs-softbank/"
+    },
+    {
+      "d": "2026-12-15",
+      "w": "Cathie Wood",
+      "k": "trade",
+      "x": {
+        "ko": "ARKK가 Coinbase·Circle을 1년 최저 근처에서 샀고, Nvidia를 약 4,200만 달러어치 팔았다.",
+        "en": "ARKK bought Coinbase and Circle near one-year lows and sold about $42M of Nvidia."
+      },
+      "u": "https://www.cryptotimes.io/2026/12/16/cathie-wood-buys-coinbase-circle-dip-while-ark-sells-nvidia-meta/"
+    },
+    {
+      "d": "2026-12-15",
+      "w": "Mark Minervini",
+      "k": "x",
+      "x": {
+        "ko": "지금 강세장이 1900년 이후 다섯 번째로 길다며 역사적 신호가 엇갈린다고 X에 썼다.",
+        "en": "Posted on X that the current bull is already the fifth-longest since 1900 and history sends mixed signals."
+      },
+      "u": "https://x.com/markminervini/status/2132942224669433983"
+    },
+    {
+      "d": "2026-12-14",
+      "w": "Tom Lee",
+      "k": "talk",
+      "x": {
+        "ko": "S&P 500이 이달 안에 강하게 반등할 것이라고 CNBC에서 말했다.",
+        "en": "Told CNBC he expects the S&P 500 to turn up strongly this month."
+      },
+      "u": "https://www.cnbc.com/video/2026/12/14/fundstrats-tom-lee-on-sp-500-i-think-were-going-to-turn-around-strongly-this-month.html"
+    },
+    {
+      "d": "2026-12-14",
+      "w": "Bill Ackman",
+      "k": "x",
+      "x": {
+        "ko": "보유 기업 일부가 2020년 3월 이후 가장 싸다는 팟캐스트 영상을 X에 올렸다.",
+        "en": "Shared a podcast clip on X saying some holdings are the cheapest since March 2020."
+      },
+      "u": "https://247wallst.com/investing/2026/12/16/billionaire-bill-ackman-says-some-of-his-best-businesses-havent-been-this-cheap-since-march-2020-here-are-his-biggest-bets/"
+    },
+    {
+      "d": "2026-12-11",
+      "w": "Jim Chanos",
+      "k": "talk",
+      "x": {
+        "ko": "상장 사모펀드 운용사는 숏, S&P 500 지수는 롱이라고 밝혔다.",
+        "en": "Said he is short listed private-equity managers and long the S&P 500."
+      },
+      "u": "https://en.coinotag.com/jim-chanos-short-private-equity-long-sp-500"
+    },
+    {
+      "d": "2026-12-11",
+      "w": "Kevin O'Leary",
+      "k": "x",
+      "x": {
+        "ko": "X에 종목 고르기 대신 저비용 인덱스 펀드 장기 보유를 권했다.",
+        "en": "Recommended on X a low-cost index fund held for decades over stock picking."
+      },
+      "u": "https://www.thestreet.com/investing/kevin-oleary-says-he-could-turn-100k-into-1-million-at-30-by-using-greatest-advantage-you-have"
+    },
+    {
+      "d": "2026-12-11",
+      "w": "Brad Gerstner",
+      "k": "talk",
+      "x": {
+        "ko": "CNBC에서 Nvidia가 이익의 10배 아래로 싸졌다고 했다. 젠슨 황 체제 유지도 지지했다.",
+        "en": "On CNBC, said Nvidia is under 10x earnings and backed keeping Jensen Huang in charge."
+      },
+      "u": "https://247wallst.com/investing/2026/12/11/brad-gerstner-says-nvidia-is-trading-at-under-10-times-earnings-after-its-latest-selloff/"
+    },
+    {
+      "d": "2026-12-10",
+      "w": "Ray Dalio",
+      "k": "x",
+      "x": {
+        "ko": "X에 빚이 많은 정부는 부도보다 화폐 가치 절하를 택한다는 대화 영상을 올리고, 대비책으로 금을 꼽았다.",
+        "en": "Posted on X that indebted governments devalue rather than default, naming gold as the hedge."
+      },
+      "u": "https://www.benzinga.com/markets/macro-economic-events/26/12/64065864/ray-dalio-warns-us-debt-currency-devaluation-gold-hedge"
+    },
+    {
+      "d": "2026-12-10",
+      "w": "Mark Minervini",
+      "k": "x",
+      "x": {
+        "ko": "반등 때 강한 종목을 조금 샀다며 주식 비중은 25% 안팎만 유지하라고 X에 썼다.",
+        "en": "Said on X he added light exposure in strong names but keeps overall exposure near 25%."
+      },
+      "u": "https://x.com/markminervini/status/2131199825546809782"
+    },
+    {
+      "d": "2026-12-09",
+      "w": "Cathie Wood",
+      "k": "trade",
+      "x": {
+        "ko": "ARK가 X-Energy·Beam·CRISPR·Kratos를 연일 매수하고 Nvidia·Palantir·AMD·Shopify를 팔았다.",
+        "en": "ARK kept buying X-Energy, Beam, CRISPR and Kratos while selling Nvidia, Palantir, AMD and Shopify."
+      },
+      "u": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-doubles-down-on-xe-beam-crsp-ktos-stocks-offloads-amd-nvda-pltr-shop/cN5ZMh2R9Ds"
+    },
+    {
+      "d": "2026-12-08",
+      "w": "Raoul Pal",
+      "k": "x",
+      "x": {
+        "ko": "X에 매매가 아니라 최고의 자산을 남들이 팔 때 사는 것이 부를 만든다고 썼다.",
+        "en": "Wrote on X that owning the best assets and buying when others sell, not trading, builds wealth."
+      },
+      "u": "https://x.com/RaoulGMI/status/2130318926173135129"
+    },
+    {
+      "d": "2026-12-07",
+      "w": "Cathie Wood",
+      "k": "trade",
+      "x": {
+        "ko": "하락한 날 ARKK가 SpaceX·AMD·CoreWeave·Cerebras를 샀다. Meta·Palantir는 줄였다.",
+        "en": "On a down day ARKK bought SpaceX, AMD, CoreWeave and Cerebras and trimmed Meta and Palantir."
+      },
+      "u": "https://www.benzinga.com/node/63941090"
+    },
+    {
+      "d": "2026-12-06",
+      "w": "Chamath Palihapitiya",
+      "k": "talk",
+      "x": {
+        "ko": "AI가 발전할수록 크립토에 불리하다는 쪽에 베팅했다.",
+        "en": "Placed a bet against crypto as AI advances."
+      },
+      "u": "https://stocktwits.com/news-articles/markets/cryptocurrency/chamath-palihapitiya-bets-against-crypto-burry-nvda-jitters-bitcoin-worth/cN5W25lR9tg"
+    },
+    {
+      "d": "2026-12-06",
+      "w": "Raoul Pal",
+      "k": "x",
+      "x": {
+        "ko": "X에 비트코인이 역대 사이클 바닥이 있던 자리에 와 있다고 썼다.",
+        "en": "Posted on X that Bitcoin sits where past cycle lows formed."
+      },
+      "u": "https://x.com/RaoulGMI/status/2129673688329158996"
+    },
+    {
+      "d": "2026-12-05",
+      "w": "Peter Brandt",
+      "k": "x",
+      "x": {
+        "ko": "X에 코인 시장 시가총액이 약 8,750억 달러까지 줄어드는 시나리오 차트를 올렸다.",
+        "en": "Posted on X a scenario chart taking total crypto market cap to about $875B."
+      },
+      "u": "https://www.thecryptoupdates.com/peter-brandt-scenario-puts-bitcoin-at-23685-on-47-market-drop/"
+    },
+    {
+      "d": "2026-12-04",
+      "w": "Peter Brandt",
+      "k": "x",
+      "x": {
+        "ko": "X에 비트코인 장기 차트가 재앙을 기다리는 모양이라고 썼다.",
+        "en": "Wrote on X that Bitcoin's long-term chart looks like a disaster waiting."
+      },
+      "u": "https://u.today/veteran-trader-peter-brandt-issues-crucial-bitcoin-btc-warning-as-crypto-liquidations-hit-39"
+    },
+    {
+      "d": "2026-12-03",
+      "w": "Michael Burry",
+      "k": "talk",
+      "x": {
+        "ko": "서브스택에서 1년간 다룬 60개 종목에 순위를 매겼다. Microsoft 2위, Nvidia 44위, Palantir 55위다.",
+        "en": "Ranked the 60 stocks he covered in his Substack's first year: Microsoft 2nd, Nvidia 44th, Palantir 55th."
+      },
+      "u": "https://fourweekmba.com/michael-burry/"
+    },
+    {
+      "d": "2026-12-02",
+      "w": "Bill Gross",
+      "k": "x",
+      "x": {
+        "ko": "X에 핌코가 버핏·멍거에게 초기 대출을 내준 일화를 올렸다.",
+        "en": "Posted on X how PIMCO made an early loan to Buffett and Munger."
+      },
+      "u": "https://www.thewealthadvisor.com/article/bill-gross-recalls-how-pimco-helped-finance-warren-buffetts-insurance-empire"
+    },
+    {
+      "d": "2026-12-01",
+      "w": "Bill Ackman",
+      "k": "talk",
+      "x": {
+        "ko": "Semafor 인터뷰에서 X에 적극적으로 글을 쓰는 게 퍼싱스퀘어에 도움이 됐다고 말했다.",
+        "en": "Told Semafor his prolific X posting has helped Pershing Square rather than hurt it."
+      },
+      "u": "https://alpha-maven.com/news/hedge-fund/bill-ackman-on-posting-jensen-huang-and-his-own-future-semafor"
+    },
+    {
+      "d": "2026-11-30",
+      "w": "Tom Lee",
+      "k": "talk",
+      "x": {
+        "ko": "2027년 말 S&P 500 목표치 8,900을 제시했다.",
+        "en": "Set an end-2027 S&P 500 target of 8,900."
+      },
+      "u": "https://www.cnbc.com/2026/11/30/the-sp-500-is-in-a-correction-why-tom-lee-sees-the-index-surging-to-8900.html"
+    },
+    {
+      "d": "2026-11-29",
+      "w": "Bill Ackman",
+      "k": "x",
+      "x": {
+        "ko": "X에 연말 강세장을 전망하는 글을 올렸다. 12월 FOMC 뒤 헤지펀드의 재매수를 예상했다.",
+        "en": "Posted on X that markets are set for a year-end rally, expecting hedge funds to buy after the December FOMC."
+      },
+      "u": "https://247wallst.com/investing/2026/11/30/bill-ackman-says-the-stock-market-is-positioned-for-a-bull-run-to-finish-2026/"
+    },
+    {
+      "d": "2026-11-27",
+      "w": "Mark Cuban",
+      "k": "talk",
+      "x": {
+        "ko": "증시가 버블이라며 현금을 들고 기회를 기다린다고 밝혔다.",
+        "en": "Said the market is in a bubble and he is holding cash."
+      },
+      "u": "https://www.aol.com/articles/mark-cuban-says-were-stock-130000000.html"
+    },
+    {
+      "d": "2026-11-25",
+      "w": "Michael Burry",
+      "k": "talk",
+      "x": {
+        "ko": "포트폴리오의 롱 비중이 최근 들어 가장 높고 숏 비중이 가장 낮다고 밝혔다.",
+        "en": "Said his portfolio carries its highest long and lowest short allocation in some time."
+      },
+      "u": "https://cryptobriefing.com/michael-burry-shifts-predominantly-long-portfolio/"
+    },
+    {
+      "d": "2026-11-24",
+      "w": "Michael Burry",
+      "k": "x",
+      "x": {
+        "ko": "젠슨 황이 복귀했어도 Nvidia 숏 논리는 여전히 유효하다고 X에 썼다.",
+        "en": "Wrote on X that his Nvidia short thesis still holds after Jensen Huang's return."
+      },
+      "u": "https://stocktwits.com/news-articles/markets/equity/michael-burry-says-nvidia-s-precarious-normal-returns-with-jensen-huang-back-at-the-helm-loads-up-on-jd-tencent-byd-stocks/cNbs1igR9kU"
+    },
+    {
+      "d": "2026-11-20",
+      "w": "Michael Burry",
+      "k": "trade",
+      "x": {
+        "ko": "Nvidia 풋의 75%를 팔고 장기 외가격 콜을 헤지로 샀다. 3일 뒤 주가는 31% 올랐다.",
+        "en": "Sold 75% of his Nvidia puts and bought long-dated out-of-the-money calls as a hedge, days before a 31% jump."
+      },
+      "u": "https://www.webull.com/news/15977037244711936"
+    },
+    {
+      "d": "2026-11-16",
+      "w": "Brad Gerstner",
+      "k": "talk",
+      "x": {
+        "ko": "CNBC에서 AI 경쟁을 '2005년의 구글'에 비유했다.",
+        "en": "Compared the AI race to 'Google 2005' on CNBC."
+      },
+      "u": "https://www.webull.com/news/15936197983060992"
     }
-   ],
-   "note": {
-    "ko": "48개를 전량 정리하고 18개를 새로 담았다. 금광주(Newmont·Barrick·Agnico)를 신규 편입한 게 눈에 띈다. 비중은 옵션을 뺀 주식 기준이다.",
-    "en": "Exited 48 names and opened 18, notably gold miners (Newmont, Barrick, Agnico). Weights exclude options."
-   },
-   "sources": [
-    {
-     "t": "StockHub",
-     "u": "https://stockhub.kr/en/insights/duquesne-13f-2026-q3"
+  ],
+  "retail": {
+    "mood": {
+      "ko": "미지근함",
+      "en": "Lukewarm"
     },
-    {
-     "t": "aktiencheck",
-     "u": "https://aktiencheck.de/depot/stanley-druckenmiller"
+    "moodNote": {
+      "ko": "설문 강세 39.2% 대 약세 40.2%로 팽팽",
+      "en": "Survey split: 39.2% bullish vs 40.2% bearish"
+    },
+    "aaii": {
+      "bull": 39.2,
+      "neu": 20.6,
+      "bear": 40.2,
+      "week": "12/16",
+      "u": "https://seekingalpha.com/article/4978763-aaii-sentiment-survey-pessimism-bounces-back"
+    },
+    "reddit": {
+      "d": "12/21",
+      "u": "https://apewisdom.io/",
+      "top": [
+        {
+          "t": "NVDA",
+          "m": 192,
+          "chg": 276
+        },
+        {
+          "t": "SPY",
+          "m": 165,
+          "chg": 175
+        },
+        {
+          "t": "MU",
+          "m": 112,
+          "chg": 261
+        },
+        {
+          "t": "ASTS",
+          "m": 75,
+          "chg": 7400
+        },
+        {
+          "t": "QQQ",
+          "m": 65,
+          "chg": 117
+        },
+        {
+          "t": "GOOG",
+          "m": 51,
+          "chg": 538
+        },
+        {
+          "t": "DTE",
+          "m": 37,
+          "chg": 76
+        },
+        {
+          "t": "GOOGL",
+          "m": 34,
+          "chg": 209
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "renaissance",
-   "name": {
-    "ko": "르네상스 테크놀로지",
-    "en": "Renaissance Technologies"
-   },
-   "who": {
-    "ko": "퀀트 헤지펀드",
-    "en": "Quant hedge fund"
-   },
-   "filed": "2026-11-12",
-   "value": "$73.4B",
-   "count": 3151,
-   "top": [
-    [
-     "MU",
-     2.2
-    ],
-    [
-     "AMD",
-     1.6
-    ],
-    [
-     "UTHR",
-     1.2
-    ],
-    [
-     "INTC",
-     1.1
-    ],
-    [
-     "GOOGL",
-     1.1
-    ]
-   ],
-   "adds": [
-    "MU +619%",
-    "AMD +140%",
-    {
-     "ko": "SPCX 신규",
-     "en": "SPCX new"
-    },
-    "SNDK"
-   ],
-   "cuts": [
-    "NVDA −99.7%",
-    {
-     "ko": "SPY 전량 매도",
-     "en": "SPY exit"
-    },
-    {
-     "ko": "BX 전량 매도",
-     "en": "BX exit"
-    }
-   ],
-   "note": {
-    "ko": "Nvidia를 사실상 모두 팔고 Micron을 1위로 올렸다. 회전율이 높은 퀀트라 장기 견해로 해석하면 안 된다.",
-    "en": "Sold nearly all its Nvidia and made Micron the top holding; a high-turnover quant book, not a long-term view."
-   },
-   "sources": [
-    {
-     "t": "Financial Tech Wiz",
-     "u": "https://www.financialtechwiz.com/investors/renaissance-technologies/13f/2026-q3/"
-    },
-    {
-     "t": "StockHub",
-     "u": "https://stockhub.kr/en/insights/renaissance-13f-2026-q3"
-    }
-   ]
   }
- ],
- "banks": [
-  {
-   "n": "Deutsche Bank",
-   "t": 9000,
-   "u": "https://www.zawya.com/en/insights/after-ai-shakeout-wall-street-remains-worryingly-bullish-for-2027-mike-dolan-2679898"
-  },
-  {
-   "n": "UBS Global Research",
-   "t": 8900,
-   "u": "https://beinsure.com/news/sp500-rebounds-as-wall-street-banks-forecast-gains/"
-  },
-  {
-   "n": "Goldman Sachs",
-   "t": 8700,
-   "u": "https://beinsure.com/news/sp500-rebounds-as-wall-street-banks-forecast-gains/"
-  },
-  {
-   "n": "Morgan Stanley",
-   "t": 8700,
-   "u": "https://beinsure.com/news/sp500-rebounds-as-wall-street-banks-forecast-gains/"
-  },
-  {
-   "n": "Barclays",
-   "t": 8700,
-   "u": "https://www.zawya.com/en/insights/after-ai-shakeout-wall-street-remains-worryingly-bullish-for-2027-mike-dolan-2679898"
-  },
-  {
-   "n": "Société Générale",
-   "t": 8500,
-   "u": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/01/major-brokerages-see-sp-500-index-extending-gains-in-2027/"
-  },
-  {
-   "n": "Seaport Research",
-   "t": 8400,
-   "u": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/01/major-brokerages-see-sp-500-index-extending-gains-in-2027/"
-  },
-  {
-   "n": "Citi",
-   "t": 8300,
-   "u": "https://fourweekmba.com/ai-wall-streets-2027-sp-500-targets-run-from-7800-to-9000/"
-  },
-  {
-   "n": "Jefferies",
-   "t": 8200,
-   "p": 9000,
-   "d": "12/14",
-   "u": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/15/jp-morgan-jefferies-lower-sp-500-targets-as-market-rally-loses-steam/"
-  },
-  {
-   "n": "UBS Global Wealth Mgmt",
-   "t": 8200,
-   "u": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/01/major-brokerages-see-sp-500-index-extending-gains-in-2027/"
-  },
-  {
-   "n": "Wells Fargo",
-   "t": 8200,
-   "u": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/01/major-brokerages-see-sp-500-index-extending-gains-in-2027/"
-  },
-  {
-   "n": "Bank of America",
-   "t": 7800,
-   "u": "https://fourweekmba.com/ai-wall-streets-2027-sp-500-targets-run-from-7800-to-9000/"
-  },
-  {
-   "n": "JPMorgan",
-   "t": 7700,
-   "p": 8200,
-   "d": "12/15",
-   "u": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/15/jp-morgan-jefferies-lower-sp-500-targets-as-market-rally-loses-steam/"
-  },
-  {
-   "n": "Stifel",
-   "t": 7000,
-   "u": "https://www.fa-mag.com/news/jpmorgan-slashes-2027-s-p-500-target-to-7-700-on-ai-risks-89599.html"
-  }
- ],
- "tickers": [
-  {
-   "t": "NVDA",
-   "n": "Nvidia",
-   "buy": [
-    "Tom Lee"
-   ],
-   "cut": [
-    "ARK",
-    "Renaissance −99.7%",
-    "Bridgewater −30%",
-    "Gerstner"
-   ],
-   "short": [
-    "Burry"
-   ]
-  },
-  {
-   "t": "MU",
-   "n": "Micron",
-   "buy": [
-    "Appaloosa #1",
-    "Renaissance #1",
-    "Bridgewater"
-   ],
-   "cut": [],
-   "short": []
-  },
-  {
-   "t": "SPCX",
-   "n": "SpaceX",
-   "buy": [
-    "ARK",
-    "Appaloosa +1,626%",
-    "Renaissance"
-   ],
-   "cut": [],
-   "short": [
-    "Chanos"
-   ]
-  },
-  {
-   "t": "AMD",
-   "n": "AMD",
-   "buy": [
-    "ARK",
-    "Renaissance +140%"
-   ],
-   "cut": [
-    "Appaloosa"
-   ],
-   "short": []
-  },
-  {
-   "t": "BTC",
-   "n": "Bitcoin",
-   "buy": [
-    "ARK (COIN·CRCL)",
-    "Raoul Pal"
-   ],
-   "cut": [],
-   "short": [
-    "Chamath",
-    "Brandt"
-   ]
-  },
-  {
-   "t": "GOLD",
-   "n": {
-    "ko": "금 · 금광주",
-    "en": "Gold & miners"
-   },
-   "buy": [
-    "Duquesne",
-    "Brandt",
-    "Dalio"
-   ],
-   "cut": [],
-   "short": []
-  },
-  {
-   "t": "GOOGL",
-   "n": "Alphabet",
-   "buy": [
-    "Berkshire #4"
-   ],
-   "cut": [
-    "Bridgewater",
-    "Duquesne"
-   ],
-   "short": []
-  },
-  {
-   "t": "PLTR",
-   "n": "Palantir",
-   "buy": [],
-   "cut": [
-    "ARK"
-   ],
-   "short": [
-    "Burry"
-   ]
-  },
-  {
-   "t": "META",
-   "n": "Meta",
-   "buy": [
-    "Ackman"
-   ],
-   "cut": [
-    "ARK",
-    "Gerstner"
-   ],
-   "short": []
-  },
-  {
-   "t": "PE",
-   "n": {
-    "ko": "상장 사모펀드 운용사",
-    "en": "Listed private equity"
-   },
-   "buy": [],
-   "cut": [
-    "Renaissance (BX)"
-   ],
-   "short": [
-    "Chanos"
-   ]
-  }
- ],
- "feed": [
-  {
-   "d": "2026-12-17",
-   "w": "Josh Brown",
-   "k": "talk",
-   "x": {
-    "ko": "웰타워를 성장성과 방어력을 다 갖춘 종목으로 꼽았다.",
-    "en": "Picked Welltower as a mix of secular growth and defensiveness."
-   },
-   "u": "https://www.cnbc.com/2026/12/17/josh-brown-says-this-best-stock-is-the-perfect-combination-of-secular-growth-and-defensiveness.html"
-  },
-  {
-   "d": "2026-12-16",
-   "w": "Kevin O'Leary",
-   "k": "talk",
-   "x": {
-    "ko": "양자컴퓨팅 주가가 떨어졌어도 다음 큰 투자 테마라고 했다.",
-    "en": "Called quantum computing the next big theme despite the sell-off."
-   },
-   "u": "https://www.benzinga.com/markets/tech/26/12/64236704/kevin-oleary-calls-quantum-computing-next-major-investment-horizon-etfs-stocks"
-  },
-  {
-   "d": "2026-12-15",
-   "w": "JPMorgan · Jefferies",
-   "k": "research",
-   "x": {
-    "ko": "JPMorgan이 2027년 말 S&P 500 목표를 8,200에서 7,700으로 내려 월가 최저가 됐다. Jefferies도 9,000에서 8,200으로 낮췄다. 연준 긴축과 AI 투자 리스크가 이유다.",
-    "en": "JPMorgan cut its end-2027 S&P 500 target to a Street-low 7,700 from 8,200 and Jefferies to 8,200 from 9,000, citing Fed tightening and AI funding risk."
-   },
-   "u": "https://www.bnnbloomberg.ca/markets/s-p-500/2026/12/15/jp-morgan-jefferies-lower-sp-500-targets-as-market-rally-loses-steam/"
-  },
-  {
-   "d": "2026-12-15",
-   "w": "Chamath Palihapitiya",
-   "k": "talk",
-   "x": {
-    "ko": "추가 금리 인상 시 AI 기업 차입 비용이 11~15%까지 오를 수 있다고 경고했다.",
-    "en": "Warned AI companies' borrowing costs could hit 11–15% if the Fed hikes further."
-   },
-   "u": "https://journalarta.com/en/2026/12/15/chamath-palihapitiya-ai-borrowing-costs-softbank/"
-  },
-  {
-   "d": "2026-12-14",
-   "w": "Tom Lee",
-   "k": "talk",
-   "x": {
-    "ko": "S&P 500이 이달 안에 강하게 반등할 것이라고 CNBC에서 말했다.",
-    "en": "Told CNBC he expects the S&P 500 to turn up strongly this month."
-   },
-   "u": "https://www.cnbc.com/video/2026/12/14/fundstrats-tom-lee-on-sp-500-i-think-were-going-to-turn-around-strongly-this-month.html"
-  },
-  {
-   "d": "2026-12-11",
-   "w": "Jim Chanos",
-   "k": "talk",
-   "x": {
-    "ko": "상장 사모펀드 운용사는 숏, S&P 500 지수는 롱이라고 밝혔다.",
-    "en": "Said he is short listed private-equity managers and long the S&P 500."
-   },
-   "u": "https://en.coinotag.com/jim-chanos-short-private-equity-long-sp-500"
-  },
-  {
-   "d": "2026-12-11",
-   "w": "Kevin O'Leary",
-   "k": "x",
-   "x": {
-    "ko": "X에 종목 고르기 대신 저비용 인덱스 펀드 장기 보유를 권했다.",
-    "en": "Recommended on X a low-cost index fund held for decades over stock picking."
-   },
-   "u": "https://www.thestreet.com/investing/kevin-oleary-says-he-could-turn-100k-into-1-million-at-30-by-using-greatest-advantage-you-have"
-  },
-  {
-   "d": "2026-12-10",
-   "w": "Ray Dalio",
-   "k": "x",
-   "x": {
-    "ko": "X에 빚이 많은 정부는 부도보다 화폐 가치 절하를 택한다는 대화 영상을 올리고, 대비책으로 금을 꼽았다.",
-    "en": "Posted on X that indebted governments devalue rather than default, naming gold as the hedge."
-   },
-   "u": "https://www.benzinga.com/markets/macro-economic-events/26/12/64065864/ray-dalio-warns-us-debt-currency-devaluation-gold-hedge"
-  },
-  {
-   "d": "2026-12-09",
-   "w": "Cathie Wood",
-   "k": "trade",
-   "x": {
-    "ko": "ARK가 X-Energy·Beam·CRISPR·Kratos를 연일 매수하고 Nvidia·Palantir·AMD·Shopify를 팔았다.",
-    "en": "ARK kept buying X-Energy, Beam, CRISPR and Kratos while selling Nvidia, Palantir, AMD and Shopify."
-   },
-   "u": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-doubles-down-on-xe-beam-crsp-ktos-stocks-offloads-amd-nvda-pltr-shop/cN5ZMh2R9Ds"
-  },
-  {
-   "d": "2026-12-08",
-   "w": "Raoul Pal",
-   "k": "x",
-   "x": {
-    "ko": "X에 매매가 아니라 최고의 자산을 남들이 팔 때 사는 것이 부를 만든다고 썼다.",
-    "en": "Wrote on X that owning the best assets and buying when others sell, not trading, builds wealth."
-   },
-   "u": "https://x.com/RaoulGMI/status/2130318926173135129"
-  },
-  {
-   "d": "2026-12-07",
-   "w": "Cathie Wood",
-   "k": "trade",
-   "x": {
-    "ko": "하락한 날 ARKK가 SpaceX·AMD·CoreWeave·Cerebras를 샀다. Meta·Palantir는 줄였다.",
-    "en": "On a down day ARKK bought SpaceX, AMD, CoreWeave and Cerebras and trimmed Meta and Palantir."
-   },
-   "u": "https://www.benzinga.com/node/63941090"
-  },
-  {
-   "d": "2026-12-06",
-   "w": "Chamath Palihapitiya",
-   "k": "talk",
-   "x": {
-    "ko": "AI가 발전할수록 크립토에 불리하다는 쪽에 베팅했다.",
-    "en": "Placed a bet against crypto as AI advances."
-   },
-   "u": "https://stocktwits.com/news-articles/markets/cryptocurrency/chamath-palihapitiya-bets-against-crypto-burry-nvda-jitters-bitcoin-worth/cN5W25lR9tg"
-  },
-  {
-   "d": "2026-12-06",
-   "w": "Raoul Pal",
-   "k": "x",
-   "x": {
-    "ko": "X에 비트코인이 역대 사이클 바닥이 있던 자리에 와 있다고 썼다.",
-    "en": "Posted on X that Bitcoin sits where past cycle lows formed."
-   },
-   "u": "https://x.com/RaoulGMI/status/2129673688329158996"
-  },
-  {
-   "d": "2026-12-05",
-   "w": "Peter Brandt",
-   "k": "x",
-   "x": {
-    "ko": "X에 코인 시장 시가총액이 약 8,750억 달러까지 줄어드는 시나리오 차트를 올렸다.",
-    "en": "Posted on X a scenario chart taking total crypto market cap to about $875B."
-   },
-   "u": "https://www.thecryptoupdates.com/peter-brandt-scenario-puts-bitcoin-at-23685-on-47-market-drop/"
-  },
-  {
-   "d": "2026-12-04",
-   "w": "Peter Brandt",
-   "k": "x",
-   "x": {
-    "ko": "X에 비트코인 장기 차트가 재앙을 기다리는 모양이라고 썼다.",
-    "en": "Wrote on X that Bitcoin's long-term chart looks like a disaster waiting."
-   },
-   "u": "https://u.today/veteran-trader-peter-brandt-issues-crucial-bitcoin-btc-warning-as-crypto-liquidations-hit-39"
-  },
-  {
-   "d": "2026-12-03",
-   "w": "Michael Burry",
-   "k": "talk",
-   "x": {
-    "ko": "서브스택에서 1년간 다룬 60개 종목에 순위를 매겼다. Microsoft 2위, Nvidia 44위, Palantir 55위다.",
-    "en": "Ranked the 60 stocks he covered in his Substack's first year: Microsoft 2nd, Nvidia 44th, Palantir 55th."
-   },
-   "u": "https://fourweekmba.com/michael-burry/"
-  },
-  {
-   "d": "2026-12-02",
-   "w": "Bill Gross",
-   "k": "x",
-   "x": {
-    "ko": "X에 핌코가 버핏·멍거에게 초기 대출을 내준 일화를 올렸다.",
-    "en": "Posted on X how PIMCO made an early loan to Buffett and Munger."
-   },
-   "u": "https://www.thewealthadvisor.com/article/bill-gross-recalls-how-pimco-helped-finance-warren-buffetts-insurance-empire"
-  },
-  {
-   "d": "2026-12-01",
-   "w": "Bill Ackman",
-   "k": "talk",
-   "x": {
-    "ko": "Semafor 인터뷰에서 X에 적극적으로 글을 쓰는 게 퍼싱스퀘어에 도움이 됐다고 말했다.",
-    "en": "Told Semafor his prolific X posting has helped Pershing Square rather than hurt it."
-   },
-   "u": "https://alpha-maven.com/news/hedge-fund/bill-ackman-on-posting-jensen-huang-and-his-own-future-semafor"
-  },
-  {
-   "d": "2026-11-30",
-   "w": "Tom Lee",
-   "k": "talk",
-   "x": {
-    "ko": "2027년 말 S&P 500 목표치 8,900을 제시했다.",
-    "en": "Set an end-2027 S&P 500 target of 8,900."
-   },
-   "u": "https://www.cnbc.com/2026/11/30/the-sp-500-is-in-a-correction-why-tom-lee-sees-the-index-surging-to-8900.html"
-  },
-  {
-   "d": "2026-11-29",
-   "w": "Bill Ackman",
-   "k": "x",
-   "x": {
-    "ko": "X에 연말 강세장을 전망하는 글을 올렸다. 12월 FOMC 뒤 헤지펀드의 재매수를 예상했다.",
-    "en": "Posted on X that markets are set for a year-end rally, expecting hedge funds to buy after the December FOMC."
-   },
-   "u": "https://247wallst.com/investing/2026/11/30/bill-ackman-says-the-stock-market-is-positioned-for-a-bull-run-to-finish-2026/"
-  },
-  {
-   "d": "2026-11-27",
-   "w": "Mark Cuban",
-   "k": "talk",
-   "x": {
-    "ko": "증시가 버블이라며 현금을 들고 기회를 기다린다고 밝혔다.",
-    "en": "Said the market is in a bubble and he is holding cash."
-   },
-   "u": "https://www.aol.com/articles/mark-cuban-says-were-stock-130000000.html"
-  },
-  {
-   "d": "2026-11-25",
-   "w": "Michael Burry",
-   "k": "talk",
-   "x": {
-    "ko": "포트폴리오의 롱 비중이 최근 들어 가장 높고 숏 비중이 가장 낮다고 밝혔다.",
-    "en": "Said his portfolio carries its highest long and lowest short allocation in some time."
-   },
-   "u": "https://cryptobriefing.com/michael-burry-shifts-predominantly-long-portfolio/"
-  },
-  {
-   "d": "2026-11-24",
-   "w": "Michael Burry",
-   "k": "x",
-   "x": {
-    "ko": "젠슨 황이 복귀했어도 Nvidia 숏 논리는 여전히 유효하다고 X에 썼다.",
-    "en": "Wrote on X that his Nvidia short thesis still holds after Jensen Huang's return."
-   },
-   "u": "https://stocktwits.com/news-articles/markets/equity/michael-burry-says-nvidia-s-precarious-normal-returns-with-jensen-huang-back-at-the-helm-loads-up-on-jd-tencent-byd-stocks/cNbs1igR9kU"
-  },
-  {
-   "d": "2026-11-20",
-   "w": "Michael Burry",
-   "k": "trade",
-   "x": {
-    "ko": "Nvidia 풋의 75%를 팔고 장기 외가격 콜을 헤지로 샀다. 3일 뒤 주가는 31% 올랐다.",
-    "en": "Sold 75% of his Nvidia puts and bought long-dated out-of-the-money calls as a hedge, days before a 31% jump."
-   },
-   "u": "https://www.webull.com/news/15977037244711936"
-  },
-  {
-   "d": "2026-11-16",
-   "w": "Brad Gerstner",
-   "k": "talk",
-   "x": {
-    "ko": "CNBC에서 AI 경쟁을 '2005년의 구글'에 비유했다.",
-    "en": "Compared the AI race to 'Google 2005' on CNBC."
-   },
-   "u": "https://www.webull.com/news/15936197983060992"
-  },
-  {
-   "d": "2026-11-16",
-   "w": "Berkshire · Bridgewater · Appaloosa · Duquesne",
-   "k": "filing",
-   "x": {
-    "ko": "3분기 13F가 제출됐다. 버크셔는 Bending Spoons를 새로 담았고, 아팔루사는 Micron을 1위로, 듀케인은 금광주를 새로 편입했다.",
-    "en": "Q3 13Fs filed: Berkshire added Bending Spoons, Appaloosa made Micron #1, Duquesne bought gold miners."
-   },
-   "u": "https://www.financialtechwiz.com/investors/david-tepper-appaloosa/"
-  },
-  {
-   "d": "2026-11-13",
-   "w": "Mohnish Pabrai",
-   "k": "filing",
-   "x": {
-    "ko": "13F에서 Warrior Met Coal(45%)과 Transocean(41%)에 집중한 포트폴리오를 유지했다.",
-    "en": "13F shows a book concentrated in Warrior Met Coal (45%) and Transocean (41%)."
-   },
-   "u": "https://en.arincen.com/funds/mohnish-pabrai-dalal-street"
-  },
-  {
-   "d": "2026-11-12",
-   "w": "Renaissance",
-   "k": "filing",
-   "x": {
-    "ko": "13F에서 Nvidia를 99.7% 줄이고 Micron을 1위 종목으로 올렸다.",
-    "en": "13F shows Nvidia cut 99.7% and Micron made the top holding."
-   },
-   "u": "https://stockhub.kr/en/insights/renaissance-13f-2026-q3"
-  }
- ],
- "retail": {
-  "mood": {
-   "ko": "미지근함",
-   "en": "Lukewarm"
-  },
-  "moodNote": {
-   "ko": "설문 강세 39.2% 대 약세 40.2%로 팽팽",
-   "en": "Survey split: 39.2% bullish vs 40.2% bearish"
-  },
-  "aaii": {
-   "bull": 39.2,
-   "neu": 20.6,
-   "bear": 40.2,
-   "week": "12/16",
-   "u": "https://seekingalpha.com/article/4978763-aaii-sentiment-survey-pessimism-bounces-back"
-  },
-  "reddit": {
-   "d": "12/17",
-   "u": "https://apewisdom.io/",
-   "top": [
-    {
-     "t": "NVDA",
-     "m": 886,
-     "chg": -20
-    },
-    {
-     "t": "SPY",
-     "m": 368,
-     "chg": -35
-    },
-    {
-     "t": "MU",
-     "m": 294,
-     "chg": 39
-    },
-    {
-     "t": "QQQ",
-     "m": 152,
-     "chg": -35
-    },
-    {
-     "t": "AMD",
-     "m": 74,
-     "chg": -34
-    },
-    {
-     "t": "DTE",
-     "m": 62,
-     "chg": -2
-    },
-    {
-     "t": "GOOG",
-     "m": 57,
-     "chg": -33
-    },
-    {
-     "t": "MSTR",
-     "m": 56,
-     "chg": 33
-    }
-   ]
-  }
- }
 }
